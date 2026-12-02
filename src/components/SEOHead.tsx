@@ -28,10 +28,11 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
     let title = 'Evostackr — Independent Software Products & Custom Engineering';
     let description =
       'Evostackr is an independent software company building proprietary products and delivering custom web, SaaS, and automation engineering.';
-    let canonical = `${baseUrl}/`;
+    let canonical: string | null = `${baseUrl}/`;
     let ogType = 'website';
     let ogImage = defaultImage;
     let schemaJson: object | null = null;
+    let robotsDirective = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 
     if (isHome) {
       title = 'Evostackr — Independent Software Products & Custom Engineering';
@@ -246,6 +247,11 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
         }
 
         schemaJson = productSchema;
+      } else {
+        title = '404 — Product Not Found | Evostackr';
+        description = 'The requested software product page could not be found.';
+        canonical = null;
+        robotsDirective = 'noindex, nofollow';
       }
     } else if (isStore) {
       title = 'Software Store — Premium Digital Products & Source Code | Evostackr';
@@ -323,6 +329,13 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
         'Evostackr Unified Optimization Suite: Technical SEO, AEO, GEO, SXO, and AI Search Intelligence Architecture.';
       canonical = `${baseUrl}/admin/seo`;
       ogType = 'website';
+      robotsDirective = 'noindex, nofollow';
+    } else {
+      // Unmatched route (client-side 404)
+      title = '404 — Page Not Found | Evostackr';
+      description = 'The requested page could not be found on Evostackr.';
+      canonical = null;
+      robotsDirective = 'noindex, nofollow';
     }
 
     // 1. Update Title
@@ -339,29 +352,38 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
       el.setAttribute('content', contentVal);
     };
 
-    // 3. Update Standard Meta
+    // 3. Update Standard & Robots Meta
     setMeta('name', 'description', description);
+    setMeta('name', 'robots', robotsDirective);
+    setMeta('name', 'googlebot', robotsDirective);
+    setMeta('name', 'bingbot', robotsDirective);
 
-    // 4. Update Canonical
+    // 4. Update or Remove Canonical
     let canonicalEl = document.querySelector('link[rel="canonical"]');
-    if (!canonicalEl) {
-      canonicalEl = document.createElement('link');
-      canonicalEl.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonicalEl);
+    if (canonical) {
+      if (!canonicalEl) {
+        canonicalEl = document.createElement('link');
+        canonicalEl.setAttribute('rel', 'canonical');
+        document.head.appendChild(canonicalEl);
+      }
+      canonicalEl.setAttribute('href', canonical);
+    } else if (canonicalEl) {
+      canonicalEl.remove();
     }
-    canonicalEl.setAttribute('href', canonical);
+
+    const effectiveUrl = canonical || `${baseUrl}${currentPath}`;
 
     // 5. Update Open Graph
     setMeta('property', 'og:title', title);
     setMeta('property', 'og:description', description);
-    setMeta('property', 'og:url', canonical);
+    setMeta('property', 'og:url', effectiveUrl);
     setMeta('property', 'og:type', ogType);
     setMeta('property', 'og:image', ogImage);
 
     // 6. Update Twitter Cards
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
-    setMeta('name', 'twitter:url', canonical);
+    setMeta('name', 'twitter:url', effectiveUrl);
     setMeta('name', 'twitter:image', ogImage);
 
     // 7. Dynamic JSON-LD Injection

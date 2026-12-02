@@ -64,6 +64,7 @@ function App() {
     }
   }, [currentPath, navigate]);
 
+  const isHomePage = currentPath === '/' || currentPath === '';
   const isSeoSuite =
     currentPath === '/admin/seo' ||
     currentPath === '/system/seo' ||
@@ -109,7 +110,7 @@ function App() {
           <ReturnPolicy onNavigateHome={() => navigate('/')} onNavigate={navigate} />
         ) : isSeoSuite ? (
           <OptimizationSuite onNavigateHome={() => navigate('/')} />
-        ) : (
+        ) : isHomePage ? (
           <>
             <Hero />
             <MarqueeBanner />
@@ -123,6 +124,52 @@ function App() {
             <FAQ />
             <Contact />
           </>
+        ) : (
+          <section className="section" aria-labelledby="not-found-heading" style={{ paddingTop: '7rem', paddingBottom: '5rem' }}>
+            <div className="container" style={{ maxWidth: '640px' }}>
+              <p className="text-meta" style={{ color: '#EF4444', fontWeight: 700, marginBottom: '0.5rem' }}>
+                HTTP 404 • PAGE NOT FOUND
+              </p>
+              <h1 id="not-found-heading" style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 800, marginBottom: '1rem' }}>
+                Page not found
+              </h1>
+              <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1.75rem', lineHeight: 1.6 }}>
+                The page you requested does not exist on Evostackr. Return to the homepage or explore our services and software store.
+              </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+                <a
+                  href="/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigate('/');
+                  }}
+                  className="btn btn--primary"
+                >
+                  Go to Homepage
+                </a>
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigate('/services');
+                  }}
+                  className="btn btn--secondary"
+                >
+                  Services
+                </a>
+                <a
+                  href="/store"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigate('/store');
+                  }}
+                  className="btn btn--secondary"
+                >
+                  Software Store
+                </a>
+              </div>
+            </div>
+          </section>
         )}
       </main>
       <Footer onNavigate={navigate} />

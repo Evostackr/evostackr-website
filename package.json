@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prerender-routes.mjs",
     "lint": "oxlint",
     "test:e2e": "node scratch/test-suite/run-tests.mjs",
     "preview": "vite preview",

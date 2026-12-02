@@ -1,1 +1,22 @@
-/*    /index.html   200
+# Legacy moved routes (server-level 301)
+/products https://blog.evostackr.in/product-launches 301
+/products/ https://blog.evostackr.in/product-launches 301
+/blog https://blog.evostackr.in/ 301
+/blog/* https://blog.evostackr.in/ 301
+
+# Valid indexable SPA routes (serve route-specific prerendered HTML with 200)
+/ /index.html 200
+/services /services/index.html 200
+/services/google-play-closed-testing /services/google-play-closed-testing/index.html 200
+/store /store/index.html 200
+/store/evoedu-pro /store/evoedu-pro/index.html 200
+/return-policy /return-policy/index.html 200
+/refund-policy /return-policy 301
+
+# Internal noindex tool routes
+/admin/seo /admin/seo/index.html 200
+/system/seo /system/seo/index.html 200
+/optimization /optimization/index.html 200
+
+# Real HTTP 404 for any unknown path (eliminates Soft 404)
+/* /404.html 404

@@ -37,6 +37,7 @@ if (!process.execArgv.includes('--experimental-strip-types')) {
 const { blogArticles, blogCategories } = await import('../src/data/blogArticles.ts');
 
 const BASE_URL = 'https://evostackr.in';
+const BLOG_BASE_URL = 'https://blog.evostackr.in';
 const isCheckOnly = process.argv.includes('--check');
 
 function escapeXml(str) {
@@ -49,14 +50,6 @@ function escapeXml(str) {
     .replace(/'/g, '&apos;');
 }
 
-function formatDateIso(dateStr) {
-  try {
-    return new Date(dateStr).toISOString().split('T')[0];
-  } catch {
-    return '2026-11-03';
-  }
-}
-
 // 3. Generate Sitemap XML
 function buildSitemapXml() {
   const lines = [
@@ -65,11 +58,11 @@ function buildSitemapXml() {
     '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
   ];
 
-  // Core Static Pages
+  // Core Static Pages (only canonical indexable evostackr.in routes)
   const staticPages = [
     {
       loc: `${BASE_URL}/`,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-02',
       changefreq: 'daily',
       priority: '1.0',
       image: {
@@ -79,51 +72,34 @@ function buildSitemapXml() {
       },
     },
     {
-      loc: `${BASE_URL}/products`,
-      lastmod: '2026-11-05',
-      changefreq: 'weekly',
-      priority: '0.9',
-    },
-    {
       loc: `${BASE_URL}/services`,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-02',
       changefreq: 'weekly',
       priority: '0.9',
     },
     {
       loc: `${BASE_URL}/services/google-play-closed-testing`,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-02',
       changefreq: 'weekly',
       priority: '0.9',
     },
     {
       loc: `${BASE_URL}/store`,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-02',
       changefreq: 'weekly',
       priority: '0.9',
     },
     {
       loc: `${BASE_URL}/store/evoedu-pro`,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-02',
       changefreq: 'weekly',
       priority: '0.9',
     },
     {
       loc: `${BASE_URL}/return-policy`,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-02',
       changefreq: 'monthly',
       priority: '0.6',
-    },
-    {
-      loc: `${BASE_URL}/blog`,
-      lastmod: '2026-11-05',
-      changefreq: 'daily',
-      priority: '0.9',
-      image: {
-        loc: `${BASE_URL}/images/blog/agentic-ai-architecture-enterprise-guide/banner.png`,
-        title: 'Evostackr Engineering Blog & Architecture Blueprints',
-        caption: 'Authoritative engineering blueprints, Play Console testing, and distributed architecture guides',
-      },
     },
   ];
 
@@ -143,33 +119,6 @@ function buildSitemapXml() {
     lines.push('  </url>');
   }
 
-  // Categories
-  for (const cat of blogCategories) {
-    lines.push('  <url>');
-    lines.push(`    <loc>${BASE_URL}/blog/category/${cat.slug}</loc>`);
-    lines.push('    <lastmod>2026-11-05</lastmod>');
-    lines.push('    <changefreq>weekly</changefreq>');
-    lines.push('    <priority>0.8</priority>');
-    lines.push('  </url>');
-  }
-
-  // Published Blog Articles
-  for (const article of blogArticles) {
-    lines.push('  <url>');
-    lines.push(`    <loc>${BASE_URL}/blog/${article.slug}</loc>`);
-    lines.push(`    <lastmod>${formatDateIso(article.modifiedDate || article.publishedDate)}</lastmod>`);
-    lines.push('    <changefreq>monthly</changefreq>');
-    lines.push('    <priority>0.8</priority>');
-    if (article.featuredImage) {
-      lines.push('    <image:image>');
-      lines.push(`      <image:loc>${BASE_URL}${article.featuredImage.url}</image:loc>`);
-      lines.push(`      <image:title>${escapeXml(article.title)}</image:title>`);
-      lines.push(`      <image:caption>${escapeXml(article.featuredImage.caption || article.featuredImage.alt)}</image:caption>`);
-      lines.push('    </image:image>');
-    }
-    lines.push('  </url>');
-  }
-
   lines.push('</urlset>');
   return lines.join('\n') + '\n';
 }
@@ -181,10 +130,10 @@ function buildRssXml() {
     '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
     '  <channel>',
     '    <title>Evostackr — Engineering Blog &amp; Product Blueprints</title>',
-    `    <link>${BASE_URL}/blog</link>`,
+    `    <link>${BLOG_BASE_URL}/</link>`,
     '    <description>Authoritative engineering guides, multi-agent AI architecture blueprints, Google Play Closed Testing playbooks, and SaaS system designs from Evostackr.</description>',
     '    <language>en-us</language>',
-    '    <lastBuildDate>Thu, 05 Nov 2026 03:00:00 GMT</lastBuildDate>',
+    '    <lastBuildDate>Wed, 02 Dec 2026 07:00:00 GMT</lastBuildDate>',
     `    <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />`,
     '    <managingEditor>support@evostackr.in (Evostackr)</managingEditor>',
     '    <webMaster>support@evostackr.in (Evostackr)</webMaster>',
@@ -194,8 +143,8 @@ function buildRssXml() {
   for (const article of blogArticles) {
     lines.push('    <item>');
     lines.push(`      <title>${escapeXml(article.title)}</title>`);
-    lines.push(`      <link>${BASE_URL}/blog/${article.slug}</link>`);
-    lines.push(`      <guid isPermaLink="true">${BASE_URL}/blog/${article.slug}</guid>`);
+    lines.push(`      <link>${BLOG_BASE_URL}/${article.slug}</link>`);
+    lines.push(`      <guid isPermaLink="true">${BLOG_BASE_URL}/${article.slug}</guid>`);
     lines.push(`      <pubDate>${article.rfcPubDate}</pubDate>`);
     lines.push(`      <description><![CDATA[${article.excerpt}]]></description>`);
     lines.push(`      <category>${escapeXml(article.categoryName)}</category>`);
@@ -217,17 +166,20 @@ function buildLlmsTxt() {
     '',
     '## Core Services & Products',
     `- [Evostackr Homepage](${BASE_URL}/): Software engineering studio, products, and commercial services.`,
+    `- [Services Overview](${BASE_URL}/services): Custom web, mobile, and publishing engineering services.`,
     `- [Google Play Closed Testing Service](${BASE_URL}/services/google-play-closed-testing): 20 verified opt-in testers for 14 continuous days meeting Google Play Console personal account requirements.`,
+    `- [Software Store](${BASE_URL}/store): Production-ready software packages and full unencrypted source code.`,
     `- [EvoEdu Pro](${BASE_URL}/store/evoedu-pro): Institutional school, college, and university management ERP.`,
-    `- [Products Portfolio](${BASE_URL}/products): SMS Campaign Manager, Fabricate, WhatsApp Past Member Extractor, 24IDChat, TempEmailFree, Pink PDF, CodeVault.`,
+    `- [Return & Refund Policy](${BASE_URL}/return-policy): Official merchant return and refund policy.`,
+    `- [Products Portfolio](${BLOG_BASE_URL}/product-launches): SMS Campaign Manager, 24IDChat, TempEmailFree, Pink PDF, CodeVault.`,
     '',
     '## Engineering Blog & Architectural Blueprints',
-    `- [Blog Index](${BASE_URL}/blog): Authoritative technical guides and system design specifications.`,
+    `- [Blog Index](${BLOG_BASE_URL}/): Authoritative technical guides and system design specifications.`,
     '',
   ];
 
   for (const article of blogArticles) {
-    lines.push(`### [${article.title}](${BASE_URL}/blog/${article.slug})`);
+    lines.push(`### [${article.title}](${BLOG_BASE_URL}/${article.slug})`);
     lines.push(`- **Category**: ${article.categoryName}`);
     lines.push(`- **Published**: ${article.publishedDate.split('T')[0]}`);
     lines.push(`- **Summary**: ${article.excerpt}`);

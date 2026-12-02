@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://evostackr.in/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,174 +13,33 @@
     </image:image>
   </url>
   <url>
-    <loc>https://evostackr.in/products</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://evostackr.in/services</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://evostackr.in/services/google-play-closed-testing</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://evostackr.in/store</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://evostackr.in/store/evoedu-pro</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://evostackr.in/return-policy</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/agentic-ai-architecture-enterprise-guide/banner.png</image:loc>
-      <image:title>Evostackr Engineering Blog &amp; Architecture Blueprints</image:title>
-      <image:caption>Authoritative engineering blueprints, Play Console testing, and distributed architecture guides</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/category/ai-engineering</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/category/cloud-architecture</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/category/software-engineering</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/category/mobile-development</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/category/devops-infrastructure</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/category/frontend-architecture</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/agentic-ai-architecture-enterprise-guide</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/agentic-ai-architecture-enterprise-guide/banner.png</image:loc>
-      <image:title>Enterprise Agentic AI Architecture: Production Blueprint for Autonomous Multi-Agent Systems</image:title>
-      <image:caption>Figure 1.0: End-to-end architecture of an enterprise multi-agent system showing the control plane, execution sandboxes, and MCP tool gateways.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/multi-tenant-saas-architecture-patterns</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/multi-tenant-saas-architecture-patterns/banner.png</image:loc>
-      <image:title>Modern Multi-Tenant SaaS Architecture: Isolation Models, Database Strategies, and Scalability</image:title>
-      <image:caption>Figure 2.0: Structural topology of cloud multi-tenancy illustrating tenant routing gateways, isolation boundaries, and database partitioning.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/microservices-design-patterns-cloud-architecture</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/microservices-design-patterns-cloud-architecture/banner.png</image:loc>
-      <image:title>Microservices Design Patterns: Architectural Blueprint for Resilient Distributed Systems</image:title>
-      <image:caption>Figure 3.0: High-resilience microservices ecosystem illustrating edge routing, asynchronous event streaming, and distributed data consistency.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/google-play-closed-testing-complete-guide</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/google-play-closed-testing-complete-guide/banner.png</image:loc>
-      <image:title>Google Play Closed Testing in 2026: The Complete Guide to the 14-Day Tester Requirement</image:title>
-      <image:caption>Figure 4.0: Official Google Play Console closed testing workflow showing tester opt-in, continuous engagement tracking, and production review submission.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/cloud-native-devops-cicd-pipeline-blueprint</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/cloud-native-devops-cicd-pipeline-blueprint/banner.png</image:loc>
-      <image:title>Cloud-Native DevOps CI/CD: Building Zero-Downtime Deployment Pipelines with Kubernetes</image:title>
-      <image:caption>Figure 5.0: Complete cloud-native delivery lifecycle illustrating automated build gates, vulnerability scanning, and GitOps continuous delivery.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/enterprise-api-integration-patterns-webhooks</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/enterprise-api-integration-patterns-webhooks/banner.png</image:loc>
-      <image:title>Enterprise API Integration Patterns: Architecting Resilient Webhooks and Event Synchronization</image:title>
-      <image:caption>Figure 6.0: Resilient webhook processing architecture decoupling synchronous HTTP ingestion from asynchronous worker execution.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/component-driven-development-design-systems</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/component-driven-development-design-systems/banner.png</image:loc>
-      <image:title>Component-Driven Development: Architecting Scalable Design Systems from Atoms to Applications</image:title>
-      <image:caption>Figure 7.0: Atomic design hierarchy illustrating how design tokens compose into reusable atomic elements and complex page views.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://evostackr.in/blog/high-throughput-messaging-infrastructure-architecture</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://evostackr.in/images/blog/high-throughput-messaging-infrastructure-architecture/banner.png</image:loc>
-      <image:title>High-Throughput Messaging Infrastructure: Designing Reliable Bulk Delivery Systems</image:title>
-      <image:caption>Figure 8.0: Carrier-grade messaging infrastructure topology showing asynchronous queue buffering, protocol transcoding, and high-frequency DLR reconciliation.</image:caption>
-    </image:image>
   </url>
 </urlset>
