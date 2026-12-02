@@ -9,21 +9,21 @@ interface ProcessStep {
 const steps: ProcessStep[] = [
   {
     step: '01',
-    title: 'Choose your site & project type',
+    title: 'Define scope and fixed deliverables',
     description:
-      'Whether you need a custom web application, an independent Android system, Google Play closed testing, or proprietary SaaS—we define exact scope upfront.',
+      'Pick a custom web app, Android utility, or Google Play closed testing track. We agree on the exact feature list, timeline, and fixed price before writing code.',
   },
   {
     step: '02',
-    title: 'Architect & Engineer with Precision',
+    title: 'Build in typed TypeScript or Kotlin',
     description:
-      'We write clean, typed TypeScript with solid architectural boundaries, Core Web Vitals optimization, zero bloated templates, and rock-solid reliability.',
+      'We write maintainable code with strict type boundaries, fast page loads, and automated checks—skipping bloated templates and third-party page builders.',
   },
   {
     step: '03',
-    title: 'Ship with 100% Code Ownership',
+    title: 'Ship with full repository ownership',
     description:
-      'Fast, verified delivery to production with full commercial licensing, complete source code repositories, and zero vendor lock-in.',
+      'You receive the live deployment, full Git repository access, and commercial rights with zero recurring platform fees or vendor lock-in.',
   },
 ];
 
@@ -31,23 +31,15 @@ export function Process() {
   return (
     <section id="process" className="process section" aria-labelledby="process-heading">
       <div className="container">
-        {/* Section Header with 4-point Sparkle Icon */}
+        {/* Section Header */}
         <div className="process__header">
           <div className="process__title-wrap">
             <h2 id="process-heading" className="process__title">
-              This is how we do things
+              How we work
             </h2>
-            <div className="process__sparkle" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M12 2 L13.8 8.2 L20 10 L13.8 11.8 L12 18 L10.2 11.8 L4 10 L10.2 8.2 Z"
-                  fill="#EF4444"
-                />
-              </svg>
-            </div>
           </div>
           <p className="process__subtitle">
-            A transparent, stress-free engineering process from day one. We keep you informed at every step with clear milestones and direct technical communication.
+            Three straightforward stages from spec to production, with direct engineer updates at every milestone.
           </p>
         </div>
 

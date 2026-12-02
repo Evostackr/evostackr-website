@@ -10,23 +10,23 @@ interface Pillar {
 const pillars: Pillar[] = [
   {
     id: 'value-proposition',
-    title: 'Value Proposition',
+    title: 'Clear Scope & Deadlines',
     description:
-      'We work closely with our clients to thoroughly understand technical requirements and deliver production-grade software within committed deadlines.',
+      'We review technical requirements upfront and ship production software on committed dates without mid-project scope creep.',
     icon: 'hourglass',
   },
   {
     id: 'business-first',
-    title: 'Business First',
+    title: 'Operational Impact First',
     description:
-      'We focus on what really matters for business growth and operational performance, rather than just moving pixels left & right.',
+      'We prioritize features that reduce manual work, speed up checkout, or unblock Play Store approval over cosmetic filler.',
     icon: 'target',
   },
   {
     id: 'follow-goal',
-    title: 'Follow the Goal',
+    title: 'Built for Speed & Longevity',
     description:
-      'Our task is to help you achieve measurable engineering and business goals, not just create a pretty picture with slow load times.',
+      'Fast page loads, clean database schemas, and readable TypeScript so your team can maintain or extend the codebase later.',
     icon: 'sparkle',
   },
 ];
@@ -35,14 +35,13 @@ export function UniqueApproach() {
   return (
     <section className="approach section" aria-labelledby="approach-heading">
       <div className="container">
-        {/* Section Header matching reference */}
+        {/* Section Header */}
         <div className="approach__header">
           <h2 id="approach-heading" className="approach__title">
-            Unique Approach
+            How we build
           </h2>
           <p className="approach__subtitle">
-            We translate requirements into robust code. Ideas into software that generates value.
-            Our mission is to give you the engineering rigor and craftsmanship of a tier-one studio.
+            Direct engineering from specification to production—written cleanly so your team owns and understands every file.
           </p>
         </div>
 
@@ -72,12 +71,8 @@ export function UniqueApproach() {
                 )}
                 {p.icon === 'sparkle' && (
                   <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
-                    <path
-                      d="M12 2 L14 9 L21 12 L14 15 L12 22 L10 15 L3 12 L10 9 Z"
-                      fill="#EF4444"
-                      stroke="#121316"
-                      strokeWidth="1.25"
-                    />
+                    <rect x="3" y="4" width="18" height="16" rx="2" stroke="#121316" strokeWidth="1.75" />
+                    <path d="M8 10l3 2-3 2M13 14h3" stroke="#EF4444" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 )}
               </div>

@@ -113,7 +113,7 @@
   border-radius: var(--radius-pill);
   padding: 0.85rem 1.75rem;
   font-weight: 700;
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .btn--neo-continue:hover {
@@ -148,7 +148,7 @@
   border: 1.5px solid rgba(18, 19, 22, 0.2);
   border-radius: var(--radius-pill);
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .quote__choice-pill:hover {
@@ -181,7 +181,7 @@
   border-radius: var(--radius-md);
   cursor: pointer;
   text-align: left;
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .quote__feature-card:hover {
@@ -229,7 +229,7 @@
   background-color: #FFFFFF;
   text-align: left;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .quote__timeline-card:hover {
@@ -338,7 +338,7 @@
   border-radius: var(--radius-pill);
   padding: 0.85rem 1.85rem;
   font-weight: 700;
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .btn--neo-whatsapp:hover {

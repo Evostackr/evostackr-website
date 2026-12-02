@@ -47,7 +47,7 @@ export function Navigation({ currentPath, onNavigate }: NavigationProps) {
       <div className="nav-topbar">
         <div className="nav-topbar__inner container">
           <span className="nav-topbar__text">
-            ✦ 10% off on any custom software &amp; website order.{' '}
+            10% off on any custom software &amp; website order.{' '}
             <a
               href="#instant-quote"
               onClick={(e) => {

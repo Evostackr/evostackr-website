@@ -9,43 +9,16 @@
   user-select: none;
 }
 
-/* ─── Subtle Keyframe Animations (Strictly 2-3 selective elements) ─── */
-
-/* 1. Floating Secondary Interface Panel */
 .hero-illustration__floating-panel {
-  animation: heroFloatPanel 6.5s ease-in-out infinite;
-  will-change: transform;
+  transform: translateY(0);
 }
 
-@keyframes heroFloatPanel {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
-}
-
-/* 2. Micro Connection Nodes Breathing Pulse */
 .hero-illustration__pulse-node {
-  animation: heroNodePulse 3.6s ease-in-out infinite;
-  transform-box: fill-box;
-  transform-origin: center;
+  opacity: 0.9;
 }
 
 .hero-illustration__pulse-node--delay {
-  animation-delay: 1.8s;
-}
-
-@keyframes heroNodePulse {
-  0%, 100% {
-    opacity: 0.4;
-    transform: scale(0.9);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.18);
-  }
+  opacity: 0.7;
 }
 
 /* 3. Settings Gear Very Slow Rotation */

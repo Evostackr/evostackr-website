@@ -56,6 +56,16 @@ export interface ClosedTestingApp {
 
 export const closedTestingApps: ClosedTestingApp[] = [
   {
+    id: 'vidoai-generator',
+    name: 'VidoAI - AI Video Generator',
+    packageId: 'com.vidoai.generator',
+    playUrl: 'https://play.google.com/store/apps/details?id=com.vidoai.generator',
+    category: 'Video & AI',
+    iconPath: '/portfolio-icons/com_vidoai_generator.webp',
+    description: 'AI video generation app on Android. Granted Google Play production access on Dec 2, 2026 after closed testing.',
+    featured: true,
+  },
+  {
     id: 'jalwa-live',
     name: 'Jalwa Live',
     packageId: 'com.jalwalive.app',

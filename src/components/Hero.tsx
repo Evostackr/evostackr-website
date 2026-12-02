@@ -10,21 +10,18 @@ export function Hero({ onExploreProducts: _onExploreProducts }: HeroProps = {}) 
       <div className="hero__inner container">
         {/* Left Column: Content */}
         <div className="hero__content">
-          <div className="hero__pill-tag">
-            <span className="hero__pill-sparkle">✦</span>
-            <span>Independent Software Studio &amp; Engineering</span>
-          </div>
+          <p className="hero__eyebrow">Independent Software Studio</p>
 
           <h1 className="hero__headline">
-            Order a custom <br />
-            <span className="hero__headline-highlight">Website &amp; Software</span> like you
-            would a pizza
+            Custom <span className="hero__headline-highlight">Web Apps &amp; Software</span>{' '}
+            <br />
+            built to ship
           </h1>
 
           <p className="hero__description">
-            We conceptualize, engineer, maintain, and publish high-performance web applications,
-            proprietary mobile systems, and Google Play closed testing tracks with zero template bloat
-            and 100% source code ownership.
+            We build custom web applications, native Android utilities, and Google Play 20-tester
+            closed testing tracks—delivered in TypeScript and Kotlin with full source code ownership
+            and zero template bloat.
           </p>
 
           <div className="hero__actions">
@@ -41,19 +38,19 @@ export function Hero({ onExploreProducts: _onExploreProducts }: HeroProps = {}) 
             </a>
           </div>
 
-          {/* Checklist Badges matching reference */}
+          {/* Checklist Badges */}
           <div className="hero__badges">
             <div className="hero__badge">
               <span className="hero__badge-check">✓</span>
-              <span>Unbeatable Quality</span>
+              <span>Fixed-Scope Milestones</span>
             </div>
             <div className="hero__badge">
               <span className="hero__badge-check">✓</span>
-              <span>Reasonable Price Range</span>
+              <span>Direct Engineer Access</span>
             </div>
             <div className="hero__badge">
               <span className="hero__badge-check">✓</span>
-              <span>100% Code Ownership</span>
+              <span>100% Source Ownership</span>
             </div>
           </div>
         </div>
@@ -176,26 +173,10 @@ export function Hero({ onExploreProducts: _onExploreProducts }: HeroProps = {}) 
                 <rect x="20" y="106" width="180" height="12" rx="4" fill="#FEE2E2" stroke="#121316" strokeWidth="1.5" />
 
                 {/* Floating pill button inside */}
-                <rect x="20" y="128" width="75" height="18" rx="9" fill="#121316" />
-                <text x="30" y="141" fill="#FFFFFF" fontSize="9" fontWeight="bold">
-                  SHIP ✦
+                <rect x="20" y="128" width="68" height="18" rx="9" fill="#121316" />
+                <text x="32" y="141" fill="#FFFFFF" fontSize="9" fontWeight="bold" fontFamily="monospace">
+                  BUILD
                 </text>
-              </g>
-
-              {/* Floating Sparkles & Accent Badges */}
-              <g transform="translate(380, 260)">
-                <circle cx="20" cy="20" r="22" fill="#FFFFFF" stroke="#121316" strokeWidth="2" />
-                <path
-                  d="M20 8 L22 17 L31 20 L22 23 L20 32 L18 23 L9 20 L18 17 Z"
-                  fill="#EF4444"
-                />
-              </g>
-
-              <g transform="translate(30, 90)">
-                <path
-                  d="M20 4 L23 16 L35 20 L23 24 L20 36 L17 24 L5 20 L17 16 Z"
-                  fill="#EF4444"
-                />
               </g>
             </svg>
           </div>

@@ -83,7 +83,7 @@
   font-size: 0.95rem;
   font-weight: 700;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .btn--neo-submit:hover {
@@ -194,7 +194,7 @@
   font-size: 0.8rem;
   font-weight: 800;
   color: var(--color-dark);
-  transition: all var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
 }
 
 .contact__social-btn:hover {

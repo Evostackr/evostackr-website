@@ -16,7 +16,7 @@ const serviceItems: ServiceItem[] = [
     number: '01',
     title: 'Custom Web & Application Engineering',
     description:
-      'Purpose-built websites and interactive web apps engineered for performance, accessibility, and business outcomes. Sub-second load times, Core Web Vitals optimization, and zero bloated template runtimes.',
+      'Purpose-built websites and web apps written in React 19, TypeScript, and Next.js. Tuned for Core Web Vitals and fast first paint without heavy CMS or template runtimes.',
     tags: ['React 19', 'TypeScript', 'Next.js', 'Vite', 'Tailwind', 'Real-Time State'],
     linkUrl: '/#contact',
     iconType: 'code',
@@ -26,7 +26,7 @@ const serviceItems: ServiceItem[] = [
     number: '02',
     title: 'Independent Software Products & Automation',
     description:
-      'Proprietary software tools built and operated by Evostackr: SMS Campaign Manager (Dual-SIM bulk Android dispatch), 24IDChat (ephemeral messaging), and TempEmailFree (disposable mail with OTP detection).',
+      'Proprietary tools built and operated by Evostackr: SMS Campaign Manager (Dual-SIM Android dispatch), 24IDChat (ephemeral messaging), and TempEmailFree (disposable mail with OTP detection).',
     tags: ['Android Foreground Services', 'Dual-SIM', 'WebSockets', 'SQLite', 'APIs'],
     linkUrl: 'https://blog.evostackr.in/product-launches',
     iconType: 'saas',
@@ -36,7 +36,7 @@ const serviceItems: ServiceItem[] = [
     number: '03',
     title: 'Google Play Closed Testing & Publishing',
     description:
-      'Guaranteed compliance with Google Play Console 20 active opt-in testers for 14+ continuous days requirement. Daily device engagement feedback, tester coordination via WhatsApp, and production access preparation.',
+      '20 verified opt-in human testers running your Android build for 14+ continuous days to satisfy Google Play Console requirements, including daily engagement logs and WhatsApp coordination.',
     tags: ['20 Active Testers', '14 Continuous Days', 'Console Compliance', '₹1,245 INR'],
     linkUrl: '/services/google-play-closed-testing',
     iconType: 'testing',
@@ -44,9 +44,9 @@ const serviceItems: ServiceItem[] = [
   {
     id: 'ux-architecture',
     number: '04',
-    title: 'User Experience Design & Cloud Architecture',
+    title: 'Interface Systems & Cloud Architecture',
     description:
-      'Design systems, API integrations, and cloud architectures built for long-term scalability. We focus on business conversion, user retention, and security standards rather than superficial visual trends.',
+      'Component libraries, REST/webhook integrations, and cloud backends built for maintainability, strict access control, and predictable operating costs.',
     tags: ['Design Systems', 'Cloud Backend', 'API Integrations', 'Security Audits'],
     linkUrl: '/#contact',
     iconType: 'design',
@@ -79,8 +79,7 @@ export function Services({ onNavigate }: ServicesProps) {
             What we do
           </h2>
           <p className="services__subtitle">
-            We conceptualize, engineer, maintain, and publish advanced digital solutions.
-            A transparent, end-to-end engineering service from A to Z.
+            Custom software engineering, proprietary utilities, and Google Play testing—handled directly by the engineers writing your code.
           </p>
         </div>
 

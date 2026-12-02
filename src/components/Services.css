@@ -40,7 +40,7 @@
   padding: 2.25rem 1.5rem;
   border-top: 1.5px solid var(--color-dark);
   background-color: transparent;
-  transition: all var(--transition-base);
+  transition: background-color var(--transition-base), border-color var(--transition-base), transform var(--transition-base);
   gap: 2rem;
   text-decoration: none;
 }

@@ -3,15 +3,15 @@ import './MarqueeBanner.css';
 export function MarqueeBanner() {
   const items = [
     'independent software studio',
-    '✦',
+    '/',
     'custom web & app development',
-    '✦',
+    '/',
     'google play closed testing',
-    '✦',
+    '/',
     'get instant quote',
-    '✦',
+    '/',
     '100% source code ownership',
-    '✦',
+    '/',
   ];
 
   return (
@@ -21,7 +21,7 @@ export function MarqueeBanner() {
           {items.map((text, i) => (
             <span
               key={`m1-${i}`}
-              className={text === '✦' ? 'marquee-banner__sparkle' : 'marquee-banner__text'}
+              className={text === '/' ? 'marquee-banner__sparkle' : 'marquee-banner__text'}
             >
               {text}
             </span>
@@ -31,7 +31,7 @@ export function MarqueeBanner() {
           {items.map((text, i) => (
             <span
               key={`m2-${i}`}
-              className={text === '✦' ? 'marquee-banner__sparkle' : 'marquee-banner__text'}
+              className={text === '/' ? 'marquee-banner__sparkle' : 'marquee-banner__text'}
             >
               {text}
             </span>

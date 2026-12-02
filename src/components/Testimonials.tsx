@@ -1,6 +1,12 @@
 import './Testimonials.css';
 import { useState } from 'react';
 
+interface ProofAttachment {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 interface Testimonial {
   id: string;
   quote: string;
@@ -8,9 +14,33 @@ interface Testimonial {
   role: string;
   company: string;
   avatarText: string;
+  verifiedDate?: string;
+  proofs?: ProofAttachment[];
 }
 
 const testimonials: Testimonial[] = [
+  {
+    id: 't4',
+    quote:
+      'Our app stayed in production review for a few days after finishing the 14-day closed track, and went live on Google Play today at 12:57 PM. Paid the remaining ₹425 balance right after it published and booked our second app on the same testing group.',
+    name: 'Vishal',
+    role: 'Creator',
+    company: 'VidoAI - AI Video Generator',
+    avatarText: 'VS',
+    verifiedDate: 'Production Access • Dec 2, 2026',
+    proofs: [
+      {
+        src: '/proofs/vidoai-live-status.png',
+        alt: 'WhatsApp confirmation showing app went live on Google Play at 12:57 PM',
+        caption: 'Live on Play Store (12:57 PM)',
+      },
+      {
+        src: '/proofs/vidoai-repeat-order.png',
+        alt: 'Payment receipt of remaining ₹425 balance on Dec 2, 2026 and repeat booking for a second app',
+        caption: '₹425 balance & 2nd app booking',
+      },
+    ],
+  },
   {
     id: 't1',
     quote:
@@ -23,7 +53,7 @@ const testimonials: Testimonial[] = [
   {
     id: 't2',
     quote:
-      'The Google Play closed testing track was seamless. They delivered 20 active testers for 14 continuous days without a single dropout. Our app got production approval on the first attempt without any back-and-forth.',
+      'The Google Play closed testing track ran without a hitch. They delivered 20 active testers for 14 continuous days without a single dropout, and our app got production approval on the first attempt.',
     name: 'Andreas Leo Ovi',
     role: 'Product Lead',
     company: 'Holding Yan Limited',
@@ -32,7 +62,7 @@ const testimonials: Testimonial[] = [
   {
     id: 't3',
     quote:
-      'SMS Campaign Manager transformed our internal dispatch operations. The Dual-SIM automated throttling and local SQLite deduplication eliminated third-party API costs entirely.',
+      'SMS Campaign Manager replaced our manual dispatch workflow. Dual-SIM throttling and local SQLite deduplication cut out third-party gateway fees completely.',
     name: 'Devansh Verma',
     role: 'Engineering Director',
     company: 'Mobility Systems India',
@@ -42,6 +72,7 @@ const testimonials: Testimonial[] = [
 
 export function Testimonials() {
   const [currentIndex, setCurrentIndex] = useState<number>(0);
+  const [activeProof, setActiveProof] = useState<ProofAttachment | null>(null);
 
   const nextTestimonial = () => {
     setCurrentIndex((prev) => (prev + 1) % testimonials.length);
@@ -86,8 +117,36 @@ export function Testimonials() {
               key={t.id}
               className={`testimonials__card ${idx === currentIndex ? 'testimonials__card--active' : ''}`}
             >
-              <div className="testimonials__quote-mark">&ldquo;</div>
+              <div className="testimonials__card-top">
+                <div className="testimonials__quote-mark">&ldquo;</div>
+                {t.verifiedDate && (
+                  <span className="testimonials__verified-badge">{t.verifiedDate}</span>
+                )}
+              </div>
               <p className="testimonials__quote-text">{t.quote}</p>
+
+              {t.proofs && t.proofs.length > 0 && (
+                <div className="testimonials__proofs" aria-label="Verified client proof screenshots">
+                  {t.proofs.map((proof) => (
+                    <button
+                      key={proof.src}
+                      type="button"
+                      className="testimonials__proof-btn"
+                      onClick={() => setActiveProof(proof)}
+                      aria-label={`View proof: ${proof.caption}`}
+                    >
+                      <img
+                        src={proof.src}
+                        alt={proof.alt}
+                        className="testimonials__proof-thumb"
+                        loading="lazy"
+                      />
+                      <span className="testimonials__proof-caption">{proof.caption}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+
               <div className="testimonials__author">
                 <div className="testimonials__avatar">{t.avatarText}</div>
                 <div className="testimonials__author-info">
@@ -101,6 +160,35 @@ export function Testimonials() {
           ))}
         </div>
       </div>
+
+      {activeProof && (
+        <div
+          className="testimonials__modal-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeProof.caption}
+          onClick={() => setActiveProof(null)}
+        >
+          <div className="testimonials__modal" onClick={(e) => e.stopPropagation()}>
+            <div className="testimonials__modal-header">
+              <span className="testimonials__modal-title">{activeProof.caption}</span>
+              <button
+                type="button"
+                className="testimonials__modal-close"
+                onClick={() => setActiveProof(null)}
+                aria-label="Close proof preview"
+              >
+                &times;
+              </button>
+            </div>
+            <img
+              src={activeProof.src}
+              alt={activeProof.alt}
+              className="testimonials__modal-img"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }
