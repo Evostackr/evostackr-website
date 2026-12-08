@@ -116,6 +116,5 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# Host and Sitemap Directives
-Host: https://evostackr.in
+# Sitemap Directive
 Sitemap: https://evostackr.in/sitemap.xml
