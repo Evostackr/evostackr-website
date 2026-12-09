@@ -6,7 +6,7 @@ Evostackr is an independent software studio building proprietary developer utili
 ## Core Services & Products
 - [Evostackr Homepage](https://evostackr.in/): Software engineering studio, products, and commercial services.
 - [Services Overview](https://evostackr.in/services): Custom web, mobile, and publishing engineering services.
-- [Google Play Closed Testing Service](https://evostackr.in/services/google-play-closed-testing): 20 verified opt-in testers for 14 continuous days meeting Google Play Console personal account requirements.
+- [Google Play Closed Testing Service](https://evostackr.in/services/google-play-closed-testing): 12 verified opt-in testers for 14 continuous days meeting Google Play Console personal account requirements.
 - [Software Store](https://evostackr.in/store): Production-ready software packages and full unencrypted source code.
 - [EvoEdu Pro](https://evostackr.in/store/evoedu-pro): Institutional school, college, and university management ERP.
 - [Return & Refund Policy](https://evostackr.in/return-policy): Official merchant return and refund policy.

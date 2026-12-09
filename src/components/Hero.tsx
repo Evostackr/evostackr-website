@@ -19,8 +19,7 @@ export function Hero({ onExploreProducts: _onExploreProducts }: HeroProps = {}) 
           </h1>
 
           <p className="hero__description">
-            We build custom web applications, native Android utilities, and Google Play 20-tester
-            closed testing tracks—delivered in TypeScript and Kotlin with full source code ownership
+            We build custom web applications, native Android utilities, and Google Play 12-tester closed testing tracks—delivered in TypeScript and Kotlin with full source code ownership
             and zero template bloat.
           </p>
 

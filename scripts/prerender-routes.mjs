@@ -33,9 +33,9 @@ const routes = [
   },
   {
     route: '/services/google-play-closed-testing',
-    title: 'Google Play Closed Testing Services — 20 Testers Track | Evostackr',
+    title: 'Google Play Closed Testing Services — 12 Testers Track | Evostackr',
     description:
-      'Evostackr provides dedicated Google Play closed testing support with 20 verified opt-in human testers across 14 consecutive days to meet Play Console publishing standards.',
+      'Evostackr provides dedicated Google Play closed testing support with 12 verified opt-in human testers across 14 consecutive days to meet Play Console publishing standards.',
     canonical: `${BASE_URL}/services/google-play-closed-testing`,
     ogType: 'website',
     ogImage: DEFAULT_IMAGE,

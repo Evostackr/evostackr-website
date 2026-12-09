@@ -53,7 +53,7 @@ const testimonials: Testimonial[] = [
   {
     id: 't2',
     quote:
-      'The Google Play closed testing track ran without a hitch. They delivered 20 active testers for 14 continuous days without a single dropout, and our app got production approval on the first attempt.',
+      'The Google Play closed testing track ran without a hitch. They delivered 12 active testers for 14 continuous days without a single dropout, and our app got production approval on the first attempt.',
     name: 'Andreas Leo Ovi',
     role: 'Product Lead',
     company: 'Holding Yan Limited',

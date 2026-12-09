@@ -2,7 +2,7 @@
 
 **Evostackr** is an independent software studio that builds proprietary utilities and ships custom web, Android, and SaaS applications for founders and businesses. Every client build ships with full Git repository access and 100% commercial source code ownership, with zero vendor lock-in or recurring platform markups.
 
-We focus on two bottlenecks that slow down independent developers and growing teams: replacing manual operational work with focused software tools, and helping Android builders satisfy Google Play Console's mandatory 20-tester closed testing requirement before production release.
+We focus on two bottlenecks that slow down independent developers and growing teams: replacing manual operational work with focused software tools, and helping Android builders satisfy Google Play Console's mandatory 12-tester closed testing requirement before production release.
 
 ---
 
@@ -29,7 +29,7 @@ Production-ready software packages with unencrypted source code and commercial l
 ## Engineering Services & Google Play Closed Testing
 
 - **Custom Web & Application Engineering** — Fixed-scope websites, interactive web apps, native Android systems, and API integrations agreed upfront with milestone-based delivery and full source handover.
-- **Google Play Closed Testing Support** — Dedicated closed testing coordination with **20 verified opt-in human testers** over **14+ continuous days** starting at **₹1,245 INR**, helping developers meet Google Play Console personal account requirements. Recent supported apps granted production access include **VidoAI - AI Video Generator** (`com.vidoai.generator`), alongside **Jalwa Live**, **Quezzy**, **Notely**, and more at [evostackr.in/services/google-play-closed-testing](https://evostackr.in/services/google-play-closed-testing).
+- **Google Play Closed Testing Support** — Dedicated closed testing coordination with **12 verified opt-in human testers** over **14+ continuous days** starting at **₹1,245 INR**, helping developers meet Google Play Console personal account requirements. Recent supported apps granted production access include **VidoAI - AI Video Generator** (`com.vidoai.generator`), alongside **Jalwa Live**, **Quezzy**, **Notely**, and more at [evostackr.in/services/google-play-closed-testing](https://evostackr.in/services/google-play-closed-testing).
 - **Instant Project Quote** — Interactive 4-step project estimator available at [evostackr.in/#instant-quote](https://evostackr.in/#instant-quote).
 
 ---

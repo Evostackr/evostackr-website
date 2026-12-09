@@ -5,13 +5,13 @@ export const topicClusters: TopicCluster[] = [
     id: 'cluster-closed-testing',
     pillarTitle: 'Google Play Closed Testing & Compliance Services',
     pillarRoute: '/services/google-play-closed-testing',
-    description: 'Comprehensive testing and tester retention infrastructure for Android developers meeting Google Play 20-tester / 14-day publishing policies.',
+    description: 'Comprehensive testing and tester retention infrastructure for Android developers meeting Google Play 12-tester / 14-day publishing policies.',
     coreEntity: 'Google Play Closed Testing',
     authorityScore: 92,
     subtopics: [
       {
-        id: 'sub-20-testers-policy',
-        title: 'Google Play 20 Testers for 14 Days Policy Requirements',
+        id: 'sub-12-testers-policy',
+        title: 'Google Play 12 Testers for 14 Days Policy Requirements',
         intent: 'informational',
         coverageStatus: 'covered',
         targetWordCount: 850,
@@ -206,10 +206,10 @@ export const searchIntentMappings: SearchIntentMapping[] = [
   {
     route: '/services/google-play-closed-testing',
     pageTitle: 'Google Play Closed Testing Services | Evostackr',
-    primaryQuery: 'Google Play closed testing services 20 testers 14 days',
+    primaryQuery: 'Google Play closed testing services 12 testers 14 days',
     intentType: 'transactional',
     secondaryKeywords: [
-      'Google Play 20 testers 14 days service',
+      'Google Play 12 testers 14 days service',
       'Android closed testing provider',
       'Google Play store publishing requirement service',
       'closed testing starting ₹1245 INR',

@@ -21,7 +21,7 @@ export const conversionFunnels: ConversionFunnel[] = [
         targetElement: '.gp-price-card',
         actionType: 'interaction',
         frictionPoints: ['Currency conversion delay or failure', 'Uncertainty over what is included in ₹1,245'],
-        optimizationHypothesis: 'Display clear starting scope (20 testers for 14 continuous days, real Android device matrix) right next to animated price.',
+        optimizationHypothesis: 'Display clear starting scope (12 testers for 14 continuous days, real Android device matrix) right next to animated price.',
       },
       {
         stepIndex: 3,

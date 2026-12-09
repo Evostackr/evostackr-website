@@ -48,7 +48,7 @@ export const services: Service[] = [
     currency: 'INR',
     detailUrl: '/services/google-play-closed-testing',
     features: [
-      '20 active opt-in testers for 14+ continuous days',
+      '12 active opt-in testers for 14+ continuous days',
       'Continuous daily device engagement feedback',
       'Google Play production-access release preparation',
       'Direct support and tester coordination via WhatsApp & email',

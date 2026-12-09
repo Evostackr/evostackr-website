@@ -221,7 +221,7 @@ export function About() {
                     <strong>Google Play Compliance Protocol</strong>
                   </div>
                   <p className="about__proof-tile-text">
-                    20 verified opt-in human testers actively tracked over 14 continuous days satisfying Google Play Console publishing criteria.
+                    12 verified opt-in human testers actively tracked over 14 continuous days satisfying Google Play Console publishing criteria.
                   </p>
                 </div>
 

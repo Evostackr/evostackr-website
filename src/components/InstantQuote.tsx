@@ -23,7 +23,7 @@ const featureOptions = [
   { id: 'admin', label: 'Custom Admin Dashboard', cost: 7000 },
   { id: 'payment', label: 'Payment Gateway Integration', cost: 6000 },
   { id: 'sms', label: 'Background Automation / SMS Engine', cost: 9000 },
-  { id: 'testing', label: 'Google Play 20-Tester Track', cost: 1245 },
+  { id: 'testing', label: 'Google Play 12-Tester Track', cost: 1245 },
   { id: 'seo', label: 'Technical SEO & Sub-Second Optimization', cost: 4000 },
 ];
 

@@ -24,7 +24,7 @@ const faqData: FAQItem[] = [
     id: 'faq-3',
     question: 'How does the Google Play Closed Testing service work?',
     answer:
-      'We assign 20 verified opt-in human testers to your Android closed track for 14+ continuous days to meet Google Play Console requirements. You receive daily device feedback, WhatsApp and email coordination, and production review preparation for a flat ₹1,245 INR.',
+      'We assign 12 verified opt-in human testers to your Android closed track for 14+ continuous days to meet Google Play Console requirements. You receive daily device feedback, WhatsApp and email coordination, and production review preparation for a flat ₹1,245 INR.',
   },
   {
     id: 'faq-4',

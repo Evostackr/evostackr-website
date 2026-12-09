@@ -167,7 +167,7 @@ function buildLlmsTxt() {
     '## Core Services & Products',
     `- [Evostackr Homepage](${BASE_URL}/): Software engineering studio, products, and commercial services.`,
     `- [Services Overview](${BASE_URL}/services): Custom web, mobile, and publishing engineering services.`,
-    `- [Google Play Closed Testing Service](${BASE_URL}/services/google-play-closed-testing): 20 verified opt-in testers for 14 continuous days meeting Google Play Console personal account requirements.`,
+    `- [Google Play Closed Testing Service](${BASE_URL}/services/google-play-closed-testing): 12 verified opt-in testers for 14 continuous days meeting Google Play Console personal account requirements.`,
     `- [Software Store](${BASE_URL}/store): Production-ready software packages and full unencrypted source code.`,
     `- [EvoEdu Pro](${BASE_URL}/store/evoedu-pro): Institutional school, college, and university management ERP.`,
     `- [Return & Refund Policy](${BASE_URL}/return-policy): Official merchant return and refund policy.`,

@@ -82,6 +82,6 @@ export const entitySignals: EntitySignal[] = [
     sameAsLinks: ['https://evostackr.in/services/google-play-closed-testing'],
     consistencyStatus: 'verified',
     declaredInDom: true,
-    notes: 'Dedicated closed testing support service for 20 testers / 14 days compliance starting at ₹1,245 INR.',
+    notes: 'Dedicated closed testing support service for 12 testers / 14 days compliance starting at ₹1,245 INR.',
   },
 ];
