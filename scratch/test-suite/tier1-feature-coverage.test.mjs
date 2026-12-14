@@ -230,7 +230,6 @@ export async function runTier1Tests() {
     const parsedSitemap = parseAndValidateXml(sitemapContent, 'sitemap.xml');
     const sitemapUrls = parsedSitemap.extractTagValues('loc');
     assertIncludes(sitemapUrls, 'https://evostackr.in/', 'sitemap.xml must list homepage');
-    assertIncludes(sitemapUrls, 'https://evostackr.in/store', 'sitemap.xml must list /store');
     assertIncludes(sitemapUrls, 'https://evostackr.in/services', 'sitemap.xml must list /services');
 
     // RSS

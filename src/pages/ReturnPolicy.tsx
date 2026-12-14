@@ -5,7 +5,7 @@ interface ReturnPolicyProps {
   onNavigate: (path: string, hash?: string) => void;
 }
 
-export function ReturnPolicy({ onNavigateHome, onNavigate }: ReturnPolicyProps) {
+export function ReturnPolicy({ onNavigateHome, onNavigate: _onNavigate }: ReturnPolicyProps) {
   return (
     <div className="return-policy-page">
       {/* Breadcrumbs Navigation */}
@@ -170,13 +170,14 @@ export function ReturnPolicy({ onNavigateHome, onNavigate }: ReturnPolicyProps) 
             <a href="mailto:support@evostackr.in" className="btn btn--dark">
               Email Support: support@evostackr.in
             </a>
-            <button
-              type="button"
-              onClick={() => onNavigate('/store')}
+            <a
+              href="https://evostackr.store/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn--secondary"
             >
               Browse Software Store <span className="arrow" aria-hidden="true">→</span>
-            </button>
+            </a>
             <button
               type="button"
               onClick={onNavigateHome}

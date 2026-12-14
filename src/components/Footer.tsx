@@ -67,8 +67,9 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href="/store"
-                  onClick={(e) => handleLinkClick(e, '/store')}
+                  href="https://evostackr.store/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="footer__link"
                 >
                   Digital Product Store

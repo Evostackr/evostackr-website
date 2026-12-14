@@ -1,6 +1,8 @@
 # Legacy moved routes (server-level 301)
 /products https://blog.evostackr.in/product-launches 301
 /products/ https://blog.evostackr.in/product-launches 301
+/store https://evostackr.store/ 301
+/store/* https://evostackr.store/ 301
 /blog https://blog.evostackr.in/ 301
 /blog/* https://blog.evostackr.in/ 301
 
@@ -8,8 +10,6 @@
 / /index.html 200
 /services /services/index.html 200
 /services/google-play-closed-testing /services/google-play-closed-testing/index.html 200
-/store /store/index.html 200
-/store/evoedu-pro /store/evoedu-pro/index.html 200
 /return-policy /return-policy/index.html 200
 /refund-policy /return-policy 301
 

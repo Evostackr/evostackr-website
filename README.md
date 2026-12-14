@@ -19,9 +19,9 @@ Evostackr designs, maintains, and operates its own software products directly in
 
 ## Software Store & Source Code Packages
 
-Production-ready software packages with unencrypted source code and commercial licensing are available through the [Evostackr Software Store](https://evostackr.in/store):
+Production-ready software packages with unencrypted source code and commercial licensing are available through the [Evostackr Software Store](https://evostackr.store/):
 
-- **EvoEdu Pro** — All-in-one self-hosted school and college management ERP built on Laravel 12 and FilamentPHP v3, covering admissions, attendance, examinations, Stripe fee collection, HR, payroll, and library inventory. Details at [evostackr.in/store/evoedu-pro](https://evostackr.in/store/evoedu-pro).
+- **EvoEdu Pro** — All-in-one self-hosted school and college management ERP built on Laravel 12 and FilamentPHP v3, covering admissions, attendance, examinations, Stripe fee collection, HR, payroll, and library inventory. Details at [evostackr.store](https://evostackr.store/).
 - **ShieldGuard** — Cross-platform mobile security application source code built with React and Capacitor. Available via [Codester](https://www.codester.com/items/76731/shieldguard-react-and-capacitor-app-source-code?ref=Evostackr).
 
 ---

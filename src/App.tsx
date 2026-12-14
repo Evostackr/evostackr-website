@@ -18,10 +18,7 @@ import { WhatsAppContactWidget } from './components/WhatsAppContactWidget';
 import { GooglePlayClosedTesting } from './pages/GooglePlayClosedTesting';
 import { OptimizationSuite } from './pages/OptimizationSuite';
 import { ServicesPage } from './pages/ServicesPage';
-import { Store } from './pages/Store';
-import { StoreProductDetail } from './pages/StoreProductDetail';
 import { ReturnPolicy } from './pages/ReturnPolicy';
-import { storeProducts } from './data/storeProducts';
 
 function getInitialPath(): string {
   if (typeof window === 'undefined') return '/';
@@ -59,6 +56,8 @@ function App() {
   useEffect(() => {
     if (currentPath === '/products') {
       window.location.href = 'https://blog.evostackr.in/product-launches';
+    } else if (currentPath === '/store' || currentPath.startsWith('/store/')) {
+      window.location.href = 'https://evostackr.store/';
     } else if (currentPath === '/blog' || currentPath.startsWith('/blog/')) {
       navigate('/');
     }
@@ -74,10 +73,6 @@ function App() {
   const isReturnPolicyPage =
     currentPath === '/return-policy' || currentPath === '/refund-policy';
   const isServicesPage = currentPath === '/services';
-  const isStorePage = currentPath === '/store';
-  const matchedProduct = currentPath.startsWith('/store/')
-    ? storeProducts.find((p) => `/store/${p.slug}` === currentPath)
-    : null;
 
   return (
     <div className="app-container app-loaded">
@@ -98,14 +93,6 @@ function App() {
             onNavigateHome={() => navigate('/')}
             onNavigate={navigate}
           />
-        ) : matchedProduct ? (
-          <StoreProductDetail
-            product={matchedProduct}
-            onNavigateHome={() => navigate('/')}
-            onNavigate={navigate}
-          />
-        ) : isStorePage ? (
-          <Store onNavigateHome={() => navigate('/')} onNavigate={navigate} />
         ) : isReturnPolicyPage ? (
           <ReturnPolicy onNavigateHome={() => navigate('/')} onNavigate={navigate} />
         ) : isSeoSuite ? (
@@ -158,11 +145,9 @@ function App() {
                   Services
                 </a>
                 <a
-                  href="/store"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate('/store');
-                  }}
+                  href="https://evostackr.store/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn--secondary"
                 >
                   Software Store

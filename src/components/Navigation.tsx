@@ -126,12 +126,10 @@ export function Navigation({ currentPath, onNavigate }: NavigationProps) {
               Products
             </a>
             <a
-              href="/store"
-              onClick={(e) => {
-                e.preventDefault();
-                handleLinkClick('/store');
-              }}
-              className={`nav__link ${currentPath === '/store' || currentPath.startsWith('/store/') ? 'nav__link--active' : ''}`}
+              href="https://evostackr.store/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nav__link"
             >
               Store
             </a>
@@ -227,11 +225,10 @@ export function Navigation({ currentPath, onNavigate }: NavigationProps) {
                 Products
               </a>
               <a
-                href="/store"
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleLinkClick('/store');
-                }}
+                href="https://evostackr.store/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={closeMenu}
                 className="nav__drawer-link"
               >
                 Store

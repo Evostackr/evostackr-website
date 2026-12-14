@@ -42,26 +42,6 @@ const routes = [
     robots: INDEX_ROBOTS,
   },
   {
-    route: '/store',
-    title: 'Software Store — Premium Digital Products & Source Code | Evostackr',
-    description:
-      'Explore the Evostackr Software Store: Production-ready digital software products, web ERP suites, and developer tools with full unencrypted source code.',
-    canonical: `${BASE_URL}/store`,
-    ogType: 'website',
-    ogImage: DEFAULT_IMAGE,
-    robots: INDEX_ROBOTS,
-  },
-  {
-    route: '/store/evoedu-pro',
-    title: 'EvoEdu Pro — School & College Management ERP | Evostackr',
-    description:
-      'An all-in-one school and college management ERP for academic operations, student and staff management, attendance, examinations, fees, HR, payroll, reporting, and administration.',
-    canonical: `${BASE_URL}/store/evoedu-pro`,
-    ogType: 'product',
-    ogImage: `${BASE_URL}/images/store/evoedu-pro/dashboard-showcase.png`,
-    robots: INDEX_ROBOTS,
-  },
-  {
     route: '/return-policy',
     title: 'Merchant Return & Refund Policy | Evostackr',
     description:

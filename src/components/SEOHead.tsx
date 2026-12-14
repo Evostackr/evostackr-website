@@ -1,7 +1,6 @@
 import { useEffect } from 'react';
 import { products } from '../data/products';
 import { services } from '../data/services';
-import { storeProducts } from '../data/storeProducts';
 
 interface SEOHeadProps {
   currentPath: string;
@@ -15,8 +14,6 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
     const isClosedTesting = currentPath === '/services/google-play-closed-testing';
     const isReturnPolicy =
       currentPath === '/return-policy' || currentPath === '/refund-policy';
-    const isStore = currentPath === '/store';
-    const isStoreProduct = currentPath.startsWith('/store/');
     const isSeoSuite =
       currentPath === '/admin/seo' ||
       currentPath === '/system/seo' ||
@@ -126,169 +123,40 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
         "Evostackr provides dedicated Google Play closed testing support with 12 verified opt-in human testers across 14 consecutive days to meet Play Console publishing standards.";
       canonical = `${baseUrl}/services/google-play-closed-testing`;
       ogType = 'service';
-      schemaJson = {
-        '@context': 'https://schema.org',
-        '@type': 'Service',
-        '@id': `${baseUrl}/services/google-play-closed-testing#service`,
-        name: 'Google Play Closed Testing Support',
-        serviceType: 'Mobile App Testing & Compliance Support',
-        description,
-        provider: {
-          '@type': 'Organization',
-          name: 'Evostackr',
-          url: `${baseUrl}/`,
-        },
-        url: `${baseUrl}/services/google-play-closed-testing`,
-        offers: {
-          '@type': 'Offer',
-          price: '1245',
-          priceCurrency: 'INR',
-          availability: 'https://schema.org/InStock',
-          url: `${baseUrl}/services/google-play-closed-testing`,
-        },
-        breadcrumb: {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
-            { '@type': 'ListItem', position: 2, name: 'Services', item: `${baseUrl}/services` },
-            {
-              '@type': 'ListItem',
-              position: 3,
-              name: 'Google Play Closed Testing',
-              item: `${baseUrl}/services/google-play-closed-testing`,
-            },
-          ],
-        },
-      };
-    } else if (isStoreProduct) {
-      const prodSlug = currentPath.replace('/store/', '').replace(/\/$/, '');
-      const prod = storeProducts.find((p) => p.slug === prodSlug);
-      if (prod) {
-        title = `${prod.name} — ${prod.category} | Evostackr`;
-        description =
-          prod.shortDescription ||
-          `Explore ${prod.name}, a modern ${prod.category} developed by Evostackr with complete source code.`;
-        canonical = `${baseUrl}/store/${prod.slug}`;
-        ogType = 'product';
-        if (prod.cardPreviewUrl) {
-          ogImage = `${baseUrl}${prod.cardPreviewUrl}`;
-        }
-        const offerData: Record<string, unknown> = {
-          '@type': 'Offer',
-          price: prod.price?.amount ? String(prod.price.amount) : '3999',
-          priceCurrency: prod.price?.currency || 'INR',
-          availability: 'https://schema.org/InStock',
-          url: `${baseUrl}/store/${prod.slug}`,
-          hasMerchantReturnPolicy: {
-            '@type': 'MerchantReturnPolicy',
-            applicableCountry: 'IN',
-            returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-            merchantReturnLink: `${baseUrl}/return-policy`,
-          },
-        };
-
-        const productSchema: Record<string, unknown> = {
+        schemaJson = {
           '@context': 'https://schema.org',
-          '@type': ['Product', 'SoftwareApplication'],
-          '@id': `${baseUrl}/store/${prod.slug}#product`,
-          name: prod.name,
-          sku: prod.sku || 'EVOEDU-PRO-001',
-          brand: {
-            '@type': 'Brand',
-            name: prod.brand || 'Evostackr',
-          },
-          description: prod.description || prod.shortDescription,
-          applicationCategory: 'EducationalApplication',
-          operatingSystem: prod.platforms?.join(', ') || 'Web / Self-Hosted',
-          url: `${baseUrl}/store/${prod.slug}`,
-          image: prod.cardPreviewUrl ? `${baseUrl}${prod.cardPreviewUrl}` : defaultImage,
-          offers: offerData,
-          author: {
+          '@type': 'Service',
+          '@id': `${baseUrl}/services/google-play-closed-testing#service`,
+          name: 'Google Play Closed Testing Support',
+          serviceType: 'Mobile App Testing & Compliance Support',
+          description,
+          provider: {
             '@type': 'Organization',
             name: 'Evostackr',
             url: `${baseUrl}/`,
+          },
+          url: `${baseUrl}/services/google-play-closed-testing`,
+          offers: {
+            '@type': 'Offer',
+            price: '1245',
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/InStock',
+            url: `${baseUrl}/services/google-play-closed-testing`,
           },
           breadcrumb: {
             '@type': 'BreadcrumbList',
             itemListElement: [
               { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
-              { '@type': 'ListItem', position: 2, name: 'Store', item: `${baseUrl}/store` },
-              { '@type': 'ListItem', position: 3, name: prod.name, item: `${baseUrl}/store/${prod.slug}` },
+              { '@type': 'ListItem', position: 2, name: 'Services', item: `${baseUrl}/services` },
+              {
+                '@type': 'ListItem',
+                position: 3,
+                name: 'Google Play Closed Testing',
+                item: `${baseUrl}/services/google-play-closed-testing`,
+              },
             ],
           },
         };
-
-        if (prod.rating) {
-          productSchema.aggregateRating = {
-            '@type': 'AggregateRating',
-            ratingValue: String(prod.rating.ratingValue),
-            reviewCount: String(prod.rating.reviewCount),
-            bestRating: String(prod.rating.bestRating || 5),
-            worstRating: String(prod.rating.worstRating || 1),
-          };
-        }
-
-        if (prod.reviews && prod.reviews.length > 0) {
-          productSchema.review = prod.reviews.map((r) => ({
-            '@type': 'Review',
-            author: {
-              '@type': 'Person',
-              name: r.author,
-            },
-            datePublished: r.datePublished,
-            reviewBody: r.reviewBody,
-            reviewRating: {
-              '@type': 'Rating',
-              ratingValue: String(r.ratingValue),
-              bestRating: '5',
-              worstRating: '1',
-            },
-          }));
-        }
-
-        schemaJson = productSchema;
-      } else {
-        title = '404 — Product Not Found | Evostackr';
-        description = 'The requested software product page could not be found.';
-        canonical = null;
-        robotsDirective = 'noindex, nofollow';
-      }
-    } else if (isStore) {
-      title = 'Software Store — Premium Digital Products & Source Code | Evostackr';
-      description =
-        'Explore the Evostackr Software Store: Production-ready digital software products, web ERP suites, and developer tools with full unencrypted source code.';
-      canonical = `${baseUrl}/store`;
-      ogType = 'website';
-      schemaJson = {
-        '@context': 'https://schema.org',
-        '@type': 'CollectionPage',
-        '@id': `${baseUrl}/store#collection`,
-        name: 'Evostackr Software Store',
-        url: `${baseUrl}/store`,
-        description,
-        breadcrumb: {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
-            { '@type': 'ListItem', position: 2, name: 'Store', item: `${baseUrl}/store` },
-          ],
-        },
-        mainEntity: {
-          '@type': 'ItemList',
-          itemListElement: storeProducts.map((p, index) => ({
-            '@type': 'ListItem',
-            position: index + 1,
-            item: {
-              '@type': 'SoftwareApplication',
-              name: p.name,
-              applicationCategory: 'EducationalApplication',
-              description: p.shortDescription,
-              url: `${baseUrl}/store/${p.slug}`,
-              image: p.cardPreviewUrl ? `${baseUrl}${p.cardPreviewUrl}` : defaultImage,
-            },
-          })),
-        },
-      };
     } else if (isReturnPolicy) {
       title = 'Merchant Return & Refund Policy | Evostackr';
       description =
