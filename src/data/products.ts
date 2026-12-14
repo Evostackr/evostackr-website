@@ -1,5 +1,5 @@
 /**
- * Evostackr — Static Software Products Data Architecture
+ * Evostackr â€” Static Software Products Data Architecture
  * 
  * Strict Scope Constraints:
  * - Local static data module (no database, no backend CMS, no API).
@@ -41,7 +41,7 @@ export const products: Product[] = [
     category: 'Mobile System',
     status: 'Live',
     image: '/images/products/sms-campaign-manager.png',
-    url: 'https://dir.evostackr.in/#/project/sms-campaign-manager',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: true,
     published: true,
   },
@@ -54,7 +54,7 @@ export const products: Product[] = [
     category: 'Venture Studio',
     status: 'Live',
     image: '/images/products/fabricate.png',
-    url: 'https://dir.evostackr.in/#/project/fabricate',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: true,
     published: true,
   },
@@ -67,7 +67,7 @@ export const products: Product[] = [
     category: 'Browser Utility',
     status: 'Live',
     image: '/images/products/whatsapp-past-member-extractor.png',
-    url: 'https://dir.evostackr.in/#/project/whatsapp-past-member-extractor',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: true,
     published: true,
   },
@@ -93,7 +93,7 @@ export const products: Product[] = [
     category: 'Privacy Utility',
     status: 'Live',
     image: '/images/products/tempemailfree.png',
-    url: 'https://dir.evostackr.in/#/project/tempemailfree',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: false,
     published: true,
   },
@@ -106,7 +106,7 @@ export const products: Product[] = [
     category: 'CLI & Tools',
     status: 'Live',
     image: '/images/products/pink-pdf.png',
-    url: 'https://dir.evostackr.in/#/project/pink-pdf',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: false,
     published: true,
   },
@@ -119,7 +119,7 @@ export const products: Product[] = [
     category: 'Mobile',
     status: 'Live',
     image: '/images/products/my-piano.png',
-    url: 'https://dir.evostackr.in/#/project/my-piano',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: false,
     published: true,
   },
@@ -132,7 +132,7 @@ export const products: Product[] = [
     category: 'Full-Stack',
     status: 'Live',
     image: '/images/products/codevault.png',
-    url: 'https://dir.evostackr.in/#/project/codevault',
+    url: 'https://blog.evostackr.in/product-launches',
     featured: false,
     published: true,
   },

@@ -21,7 +21,7 @@ export const caseStudies: CaseStudy[] = [
     problem: 'Businesses face prohibitive third-party SMS gateway fees and carrier rate-limiting when conducting bulk mobile outreach.',
     solution: 'Built a native Android Dual-SIM bulk dispatch engine leveraging persistent Foreground Services, intelligent throttling, and local SQLite deduplication.',
     technologies: ['Kotlin', 'Jetpack Compose', 'Room SQLite', 'Android SDK 35', 'Foreground Services'],
-    url: 'https://dir.evostackr.in/#/project/sms-campaign-manager',
+    url: 'https://blog.evostackr.in/product-launches',
   },
   {
     id: '24idchat-case',
@@ -39,7 +39,7 @@ export const caseStudies: CaseStudy[] = [
     problem: 'Users need disposable email addresses for sign-ups without exposing personal inboxes to spam, marketing lists, or credential leaks.',
     solution: 'Built a serverless temporary email service with real-time auto-refreshing inboxes and algorithmic OTP verification code detection.',
     technologies: ['Next.js', 'React 19', 'TypeScript', 'Edge API', 'Tailwind CSS'],
-    url: 'https://dir.evostackr.in/#/project/tempemailfree',
+    url: 'https://blog.evostackr.in/product-launches',
   },
 ];
 

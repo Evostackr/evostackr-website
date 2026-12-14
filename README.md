@@ -10,10 +10,10 @@ We focus on two bottlenecks that slow down independent developers and growing te
 
 Evostackr designs, maintains, and operates its own software products directly in-house:
 
-- **SMS Campaign Manager** — Native Android Dual-SIM bulk SMS dispatch engine using hardware modems, Foreground Services, intelligent throttling, and local SQLite deduplication without third-party SMS gateway fees.
-- **24IDChat** — Real-time anonymous chat platform with 24-hour rotating identities and self-purging message streams. Live at [24idchat.evostackr.in](https://24idchat.evostackr.in/).
-- **TempEmailFree** — Instant disposable email inbox generator with automated OTP verification code detection for sign-ups and QA testing.
-- **WhatsApp Past Member Extractor** — Browser utility that exports historical participants who left or were removed from WhatsApp Web groups to CSV, Excel, and VCF.
+- **SMS Campaign Manager** â€” Native Android Dual-SIM bulk SMS dispatch engine using hardware modems, Foreground Services, intelligent throttling, and local SQLite deduplication without third-party SMS gateway fees.
+- **24IDChat** â€” Real-time anonymous chat platform with 24-hour rotating identities and self-purging message streams. Live at [24idchat.evostackr.in](https://24idchat.evostackr.in/).
+- **TempEmailFree** â€” Instant disposable email inbox generator with automated OTP verification code detection for sign-ups and QA testing.
+- **WhatsApp Past Member Extractor** â€” Browser utility that exports historical participants who left or were removed from WhatsApp Web groups to CSV, Excel, and VCF.
 
 ---
 
@@ -21,16 +21,16 @@ Evostackr designs, maintains, and operates its own software products directly in
 
 Production-ready software packages with unencrypted source code and commercial licensing are available through the [Evostackr Software Store](https://evostackr.store/):
 
-- **EvoEdu Pro** — All-in-one self-hosted school and college management ERP built on Laravel 12 and FilamentPHP v3, covering admissions, attendance, examinations, Stripe fee collection, HR, payroll, and library inventory. Details at [evostackr.store](https://evostackr.store/).
-- **ShieldGuard** — Cross-platform mobile security application source code built with React and Capacitor. Available via [Codester](https://www.codester.com/items/76731/shieldguard-react-and-capacitor-app-source-code?ref=Evostackr).
+- **EvoEdu Pro** â€” All-in-one self-hosted school and college management ERP built on Laravel 12 and FilamentPHP v3, covering admissions, attendance, examinations, Stripe fee collection, HR, payroll, and library inventory. Details at [evostackr.store](https://evostackr.store/).
+- **ShieldGuard** â€” Cross-platform mobile security application source code built with React and Capacitor. Available via [Codester](https://www.codester.com/items/76731/shieldguard-react-and-capacitor-app-source-code?ref=Evostackr).
 
 ---
 
 ## Engineering Services & Google Play Closed Testing
 
-- **Custom Web & Application Engineering** — Fixed-scope websites, interactive web apps, native Android systems, and API integrations agreed upfront with milestone-based delivery and full source handover.
-- **Google Play Closed Testing Support** — Dedicated closed testing coordination with **12 verified opt-in human testers** over **14+ continuous days** starting at **₹1,245 INR**, helping developers meet Google Play Console personal account requirements. Recent supported apps granted production access include **VidoAI - AI Video Generator** (`com.vidoai.generator`), alongside **Jalwa Live**, **Quezzy**, **Notely**, and more at [evostackr.in/services/google-play-closed-testing](https://evostackr.in/services/google-play-closed-testing).
-- **Instant Project Quote** — Interactive 4-step project estimator available at [evostackr.in/#instant-quote](https://evostackr.in/#instant-quote).
+- **Custom Web & Application Engineering** â€” Fixed-scope websites, interactive web apps, native Android systems, and API integrations agreed upfront with milestone-based delivery and full source handover.
+- **Google Play Closed Testing Support** â€” Dedicated closed testing coordination with **12 verified opt-in human testers** over **14+ continuous days** starting at **â‚¹1,245 INR**, helping developers meet Google Play Console personal account requirements. Recent supported apps granted production access include **VidoAI - AI Video Generator** (`com.vidoai.generator`), alongside **Jalwa Live**, **Quezzy**, **Notely**, and more at [evostackr.in/services/google-play-closed-testing](https://evostackr.in/services/google-play-closed-testing).
+- **Instant Project Quote** â€” Interactive 4-step project estimator available at [evostackr.in/#instant-quote](https://evostackr.in/#instant-quote).
 
 ---
 
@@ -51,6 +51,6 @@ Use the [Instant Quote](https://evostackr.in/#instant-quote) configurator, messa
 
 - **Website:** [evostackr.in](https://evostackr.in/)
 - **Engineering Blog & Product Launches:** [blog.evostackr.in](https://blog.evostackr.in/)
-- **Project Directory:** [dir.evostackr.in](https://dir.evostackr.in/)
+- **Project Directory:** [blog.evostackr.in](https://blog.evostackr.in/product-launches)
 - **Support Email:** `support@evostackr.in`
 - **WhatsApp:** [+91 62028 50596](https://wa.me/916202850596)

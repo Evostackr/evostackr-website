@@ -17,10 +17,10 @@ export const conversionFunnels: ConversionFunnel[] = [
       },
       {
         stepIndex: 2,
-        name: 'Inspecting Currency-Converted Pricing (₹1,245 INR / USD)',
+        name: 'Inspecting Currency-Converted Pricing (â‚¹1,245 INR / USD)',
         targetElement: '.gp-price-card',
         actionType: 'interaction',
-        frictionPoints: ['Currency conversion delay or failure', 'Uncertainty over what is included in ₹1,245'],
+        frictionPoints: ['Currency conversion delay or failure', 'Uncertainty over what is included in â‚¹1,245'],
         optimizationHypothesis: 'Display clear starting scope (12 testers for 14 continuous days, real Android device matrix) right next to animated price.',
       },
       {
@@ -87,7 +87,7 @@ export const backlinkObservations: BacklinkObservation[] = [
   },
   {
     id: 'bl-2',
-    referringDomain: 'dir.evostackr.in',
+    referringDomain: 'blog.evostackr.in',
     targetPage: 'https://evostackr.in/',
     anchorText: 'Evostackr Studio',
     type: 'directory',

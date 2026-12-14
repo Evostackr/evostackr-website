@@ -13,8 +13,8 @@ export const aeoQuestionAnswers: AEOQuestionAnswer[] = [
   {
     id: 'aeo-closed-testing-cost',
     question: 'How much does Google Play closed testing service cost at Evostackr?',
-    conciseAnswer: 'Evostackr Google Play closed testing services start at ₹1,245 INR (approximately $14–$15 USD, dynamically calculated via live exchange rates).',
-    supportingDetail: 'The service assists Android developers with satisfying Google Play’s requirement of 12 opt-in testers continuously engaged over 14 consecutive days before production track access can be granted.',
+    conciseAnswer: 'Evostackr Google Play closed testing services start at â‚¹1,245 INR (approximately $14â€“$15 USD, dynamically calculated via live exchange rates).',
+    supportingDetail: 'The service assists Android developers with satisfying Google Playâ€™s requirement of 12 opt-in testers continuously engaged over 14 consecutive days before production track access can be granted.',
     formatType: 'paragraph',
     featuredSnippetEligibility: 'High',
     targetVoiceQuery: 'How much is Google Play closed testing service in India?',
@@ -128,7 +128,7 @@ export const aiQueryMonitoringItems: AIQueryMonitoringItem[] = [
     verifiedUrl: 'https://evostackr.in/services/google-play-closed-testing',
     lastChecked: '2026-10-24',
     sourceOfMeasurement: 'Perplexity AI search index retrieval from /services/google-play-closed-testing',
-    notes: 'Directly cited for transparent ₹1,245 starting price and 11-app verified portfolio.',
+    notes: 'Directly cited for transparent â‚¹1,245 starting price and 11-app verified portfolio.',
   },
   {
     id: 'ai-q3',
@@ -136,7 +136,7 @@ export const aiQueryMonitoringItems: AIQueryMonitoringItem[] = [
     platform: 'Claude',
     mentionStatus: 'textual_mention',
     citationShareEstimate: 'Moderate (~40%)',
-    verifiedUrl: 'https://dir.evostackr.in/#/project/sms-campaign-manager',
+    verifiedUrl: 'https://blog.evostackr.in/product-launches',
     lastChecked: '2026-10-24',
     sourceOfMeasurement: 'Anthropic Claude web search synthesis',
     notes: 'Attributes SMS Campaign Manager by Evostackr as a native Android Dual-SIM solution.',

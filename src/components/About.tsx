@@ -21,7 +21,7 @@ export function About() {
             <div className="about__text">
               <p className="about__paragraph">
                 We're an independent software company. We design, build, and operate our own 
-                digital products — and we bring that same engineering discipline to custom 
+                digital products â€” and we bring that same engineering discipline to custom 
                 software we develop for others.
               </p>
               <p className="about__paragraph">
@@ -124,7 +124,7 @@ export function About() {
                       <path d="M12 22V12" />
                     </svg>
                   </div>
-                  <span className="about__proof-badge text-meta">01 • Commercial Proof</span>
+                  <span className="about__proof-badge text-meta">01 â€¢ Commercial Proof</span>
                 </div>
                 <h4 className="about__proof-card-title">Production Software &amp; Deliverables</h4>
               </div>
@@ -174,9 +174,9 @@ export function About() {
               </div>
 
               <div className="about__proof-footer">
-                <a href="https://dir.evostackr.in/" target="_blank" rel="noopener noreferrer" className="about__proof-link">
+                <a href="https://blog.evostackr.in/product-launches" target="_blank" rel="noopener noreferrer" className="about__proof-link">
                   <span>Source: Evostackr Project Directory</span>
-                  <span className="arrow" aria-hidden="true">↗</span>
+                  <span className="arrow" aria-hidden="true">â†—</span>
                 </a>
               </div>
             </article>
@@ -191,7 +191,7 @@ export function About() {
                       <path d="m9 12 2 2 4-4" />
                     </svg>
                   </div>
-                  <span className="about__proof-badge text-meta">02 • Methodology</span>
+                  <span className="about__proof-badge text-meta">02 â€¢ Methodology</span>
                 </div>
                 <h4 className="about__proof-card-title">Privacy &amp; Engineering Standards</h4>
               </div>
@@ -243,7 +243,7 @@ export function About() {
               <div className="about__proof-footer">
                 <a href="/services/google-play-closed-testing" className="about__proof-link">
                   <span>Methodology: 14-Day Testing Protocol</span>
-                  <span className="arrow" aria-hidden="true">→</span>
+                  <span className="arrow" aria-hidden="true">â†’</span>
                 </a>
               </div>
             </article>
@@ -259,7 +259,7 @@ export function About() {
                       <path d="m14.5 4-5 16" />
                     </svg>
                   </div>
-                  <span className="about__proof-badge text-meta">03 • Provenance</span>
+                  <span className="about__proof-badge text-meta">03 â€¢ Provenance</span>
                 </div>
                 <h4 className="about__proof-card-title">Authorship &amp; Public Code</h4>
               </div>
@@ -311,7 +311,7 @@ export function About() {
               <div className="about__proof-footer">
                 <a href="https://github.com/Evostackr" target="_blank" rel="noopener noreferrer" className="about__proof-link">
                   <span>Provenance: github.com/Evostackr</span>
-                  <span className="arrow" aria-hidden="true">↗</span>
+                  <span className="arrow" aria-hidden="true">â†—</span>
                 </a>
               </div>
             </article>
@@ -326,7 +326,7 @@ export function About() {
                       <polyline points="12 6 12 12 16 14" />
                     </svg>
                   </div>
-                  <span className="about__proof-badge text-meta">04 • Guarantees</span>
+                  <span className="about__proof-badge text-meta">04 â€¢ Guarantees</span>
                 </div>
                 <h4 className="about__proof-card-title">Direct Engineering SLA &amp; Pricing</h4>
               </div>
@@ -342,7 +342,7 @@ export function About() {
                     <strong>Direct Engineer Access</strong>
                   </div>
                   <p className="about__proof-tile-text">
-                    Communication directly with software engineers via official WhatsApp and email—no automated bots or sales gatekeepers.
+                    Communication directly with software engineers via official WhatsApp and emailâ€”no automated bots or sales gatekeepers.
                   </p>
                 </div>
 
@@ -370,7 +370,7 @@ export function About() {
                     <strong>Transparent Fixed Pricing</strong>
                   </div>
                   <p className="about__proof-tile-text">
-                    Clear, upfront starting rates (from ₹1,245 INR / $49 USD) with confirmed terms prior to engagement.
+                    Clear, upfront starting rates (from â‚¹1,245 INR / $49 USD) with confirmed terms prior to engagement.
                   </p>
                 </div>
               </div>
@@ -378,7 +378,7 @@ export function About() {
               <div className="about__proof-footer">
                 <a href="mailto:support@evostackr.in" className="about__proof-link">
                   <span>Guarantees: support@evostackr.in</span>
-                  <span className="arrow" aria-hidden="true">→</span>
+                  <span className="arrow" aria-hidden="true">â†’</span>
                 </a>
               </div>
             </article>

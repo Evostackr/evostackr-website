@@ -144,7 +144,7 @@ export function Footer({ onNavigate }: FooterProps) {
             </a>
             <span className="footer__legal-dot">&bull;</span>
             <a
-              href="https://dir.evostackr.in/"
+              href="https://blog.evostackr.in/product-launches"
               target="_blank"
               rel="noopener noreferrer"
               className="footer__legal-link"

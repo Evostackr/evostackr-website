@@ -20,9 +20,9 @@ export function Contact() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const text = `Hello Evostackr! New message from ${formData.fullName} (${formData.organization || 'Individual'}):
-• Email: ${formData.email}
-• Phone: ${formData.contactNumber}
-• Message: ${formData.message}`;
+â€¢ Email: ${formData.email}
+â€¢ Phone: ${formData.contactNumber}
+â€¢ Message: ${formData.message}`;
 
     window.open(getWhatsAppMessageUrl(true, text), '_blank', 'noopener,noreferrer');
     setSubmitted(true);
@@ -43,7 +43,7 @@ export function Contact() {
 
             {submitted ? (
               <div className="contact__success">
-                <span className="contact__success-check">✓</span>
+                <span className="contact__success-check">âœ“</span>
                 <div>
                   <strong>Thank you, {formData.fullName}!</strong>
                   <p>Your message was prepared. We have also opened WhatsApp to initiate direct chat with our lead engineer.</p>
@@ -195,7 +195,7 @@ export function Contact() {
                   GH
                 </a>
                 <a
-                  href="https://dir.evostackr.in/"
+                  href="https://blog.evostackr.in/product-launches"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact__social-btn"
