@@ -14,6 +14,8 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
     const isClosedTesting = currentPath === '/services/google-play-closed-testing';
     const isReturnPolicy =
       currentPath === '/return-policy' || currentPath === '/refund-policy';
+    const isTerms = currentPath === '/terms';
+    const isPrivacy = currentPath === '/privacy';
     const isSeoSuite =
       currentPath === '/admin/seo' ||
       currentPath === '/system/seo' ||
@@ -189,6 +191,58 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
           applicableCountry: 'IN',
           returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
           merchantReturnLink: `${baseUrl}/return-policy`,
+        },
+      };
+    } else if (isTerms) {
+      title = 'Terms of Service | Evostackr';
+      description =
+        'Terms of Service governing Evostackr (https://evostackr.in), custom software and SaaS engineering, Google Play closed testing coordination, and affiliated portals.';
+      canonical = `${baseUrl}/terms`;
+      ogType = 'website';
+      schemaJson = {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        '@id': `${baseUrl}/terms#webpage`,
+        url: `${baseUrl}/terms`,
+        name: 'Evostackr Terms of Service',
+        description,
+        publisher: {
+          '@type': 'Organization',
+          name: 'Evostackr',
+          url: `${baseUrl}/`,
+        },
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+            { '@type': 'ListItem', position: 2, name: 'Terms of Service', item: `${baseUrl}/terms` },
+          ],
+        },
+      };
+    } else if (isPrivacy) {
+      title = 'Privacy Policy | Evostackr';
+      description =
+        'Privacy Policy explaining how Evostackr (https://evostackr.in) collects, uses, and protects inquiry, portal, and telemetry data.';
+      canonical = `${baseUrl}/privacy`;
+      ogType = 'website';
+      schemaJson = {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        '@id': `${baseUrl}/privacy#webpage`,
+        url: `${baseUrl}/privacy`,
+        name: 'Evostackr Privacy Policy',
+        description,
+        publisher: {
+          '@type': 'Organization',
+          name: 'Evostackr',
+          url: `${baseUrl}/`,
+        },
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+            { '@type': 'ListItem', position: 2, name: 'Privacy Policy', item: `${baseUrl}/privacy` },
+          ],
         },
       };
     } else if (isSeoSuite) {

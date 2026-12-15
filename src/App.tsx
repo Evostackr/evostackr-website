@@ -19,6 +19,8 @@ import { GooglePlayClosedTesting } from './pages/GooglePlayClosedTesting';
 import { OptimizationSuite } from './pages/OptimizationSuite';
 import { ServicesPage } from './pages/ServicesPage';
 import { ReturnPolicy } from './pages/ReturnPolicy';
+import { TermsOfService } from './pages/TermsOfService';
+import { PrivacyPolicy } from './pages/PrivacyPolicy';
 
 function getInitialPath(): string {
   if (typeof window === 'undefined') return '/';
@@ -72,6 +74,8 @@ function App() {
   const isClosedTestingPage = currentPath === '/services/google-play-closed-testing';
   const isReturnPolicyPage =
     currentPath === '/return-policy' || currentPath === '/refund-policy';
+  const isTermsPage = currentPath === '/terms';
+  const isPrivacyPage = currentPath === '/privacy';
   const isServicesPage = currentPath === '/services';
 
   return (
@@ -95,6 +99,10 @@ function App() {
           />
         ) : isReturnPolicyPage ? (
           <ReturnPolicy onNavigateHome={() => navigate('/')} onNavigate={navigate} />
+        ) : isTermsPage ? (
+          <TermsOfService onNavigateHome={() => navigate('/')} onNavigate={navigate} />
+        ) : isPrivacyPage ? (
+          <PrivacyPolicy onNavigateHome={() => navigate('/')} onNavigate={navigate} />
         ) : isSeoSuite ? (
           <OptimizationSuite onNavigateHome={() => navigate('/')} />
         ) : isHomePage ? (

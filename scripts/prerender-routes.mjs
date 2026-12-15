@@ -52,6 +52,26 @@ const routes = [
     robots: INDEX_ROBOTS,
   },
   {
+    route: '/terms',
+    title: 'Terms of Service | Evostackr',
+    description:
+      'Terms of Service governing Evostackr (https://evostackr.in), custom software and SaaS engineering, Google Play closed testing coordination, and affiliated portals.',
+    canonical: `${BASE_URL}/terms`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
+    route: '/privacy',
+    title: 'Privacy Policy | Evostackr',
+    description:
+      'Privacy Policy explaining how Evostackr (https://evostackr.in) collects, uses, and protects inquiry, portal, and telemetry data.',
+    canonical: `${BASE_URL}/privacy`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
     route: '/admin/seo',
     title: 'Optimization Suite & Search Intelligence | Evostackr',
     description:

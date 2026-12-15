@@ -12,6 +12,8 @@
 /services/google-play-closed-testing /services/google-play-closed-testing/index.html 200
 /return-policy /return-policy/index.html 200
 /refund-policy /return-policy 301
+/terms /terms/index.html 200
+/privacy /privacy/index.html 200
 
 # Internal noindex tool routes
 /admin/seo /admin/seo/index.html 200

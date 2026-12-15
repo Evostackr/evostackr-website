@@ -136,11 +136,34 @@ export function Footer({ onNavigate }: FooterProps) {
           <p className="footer__copy">&copy; {CURRENT_YEAR} Evostackr. All rights reserved.</p>
           <div className="footer__legal">
             <a
+              href="/terms"
+              onClick={(e) => handleLinkClick(e, '/terms')}
+              className="footer__legal-link"
+            >
+              Terms of Service
+            </a>
+            <span className="footer__legal-dot">&bull;</span>
+            <a
+              href="/privacy"
+              onClick={(e) => handleLinkClick(e, '/privacy')}
+              className="footer__legal-link"
+            >
+              Privacy Policy
+            </a>
+            <span className="footer__legal-dot">&bull;</span>
+            <a
               href="/return-policy"
               onClick={(e) => handleLinkClick(e, '/return-policy')}
               className="footer__legal-link"
             >
               Return &amp; Refund Policy
+            </a>
+            <span className="footer__legal-dot">&bull;</span>
+            <a
+              href="mailto:support@evostackr.in"
+              className="footer__legal-link"
+            >
+              support@evostackr.in
             </a>
             <span className="footer__legal-dot">&bull;</span>
             <a

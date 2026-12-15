@@ -89,6 +89,18 @@ function buildSitemapXml() {
       changefreq: 'monthly',
       priority: '0.6',
     },
+    {
+      loc: `${BASE_URL}/terms`,
+      lastmod: '2026-12-15',
+      changefreq: 'monthly',
+      priority: '0.5',
+    },
+    {
+      loc: `${BASE_URL}/privacy`,
+      lastmod: '2026-12-15',
+      changefreq: 'monthly',
+      priority: '0.5',
+    },
   ];
 
   for (const page of staticPages) {
