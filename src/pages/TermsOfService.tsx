@@ -33,18 +33,18 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
         <div className="return-policy-page__layout">
           <div className="section-label">
             <span className="section-label__line" />
-            <span className="text-meta">LEGAL AGREEMENT &amp; SERVICE TERMS</span>
+            <span className="text-meta">PLAIN-ENGLISH SERVICE TERMS</span>
           </div>
           <h1 id="terms-title" className="return-policy-page__title">
             Terms of <span className="text-editorial">Service</span>
           </h1>
           <p className="return-policy-page__description">
-            These Terms of Service govern your access to and use of the EvoStackr website (<code>https://evostackr.in</code>), custom engineering and testing services, and affiliated product portals.
+            Here is how working with EvoStackr (<code>https://evostackr.in</code>) works—covering our engineering services, separate product portals, billing, and code ownership.
           </p>
           <div className="return-policy-page__meta-badge">
             <span>Last Updated: December 2026</span>
             <span>•</span>
-            <span>Jurisdiction: India</span>
+            <span>Governing Law: India</span>
           </div>
         </div>
       </header>
@@ -59,7 +59,7 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
           </div>
           <div className="return-policy-card__body">
             <p>
-              <strong>EvoStackr</strong> (<code>https://evostackr.in</code>) is the parent technology brand and software development platform offering developer and business services, including:
+              <strong>EvoStackr</strong> (<code>https://evostackr.in</code>) is our main technology brand and software studio. Through this site, we offer developer and business services:
             </p>
             <ul>
               <li>Google Play closed testing coordination;</li>
@@ -67,7 +67,7 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
               <li>Landing page and custom software development.</li>
             </ul>
             <p>
-              EvoStackr also operates separate product portals, including{' '}
+              We also run separate product portals at{' '}
               <a href="https://rawlens.evostackr.in" target="_blank" rel="noopener noreferrer" className="link-underline">
                 rawlens.evostackr.in
               </a>{' '}
@@ -75,7 +75,7 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
               <a href="https://evostackr.store" target="_blank" rel="noopener noreferrer" className="link-underline">
                 evostackr.store
               </a>
-              , which may present additional product-specific terms at checkout or sign-up.
+              . Those portals handle their own accounts and may include product-specific terms when you sign up or buy.
             </p>
           </div>
         </article>
@@ -88,13 +88,13 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
           </div>
           <div className="return-policy-card__body">
             <p>
-              No direct payment checkout occurs on <code>https://evostackr.in</code>.
+              You cannot check out or pay directly on <code>https://evostackr.in</code>.
             </p>
             <p>
-              SaaS subscriptions and digital software products are processed separately on their respective portals (such as <code>rawlens.evostackr.in</code> and <code>evostackr.store</code>) via third-party Merchant of Record providers.
+              SaaS subscriptions and digital products are billed separately on their own portals (<code>rawlens.evostackr.in</code> and <code>evostackr.store</code>) through third-party Merchant of Record providers.
             </p>
             <p>
-              Client software development, landing page builds, and Google Play closed testing services are billed per agreed project scope, milestones, and direct invoicing terms confirmed prior to work starting.
+              For custom development, landing pages, and Google Play closed testing, we agree on the scope, milestones, and price upfront and invoice directly.
             </p>
           </div>
         </article>
@@ -107,13 +107,13 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
           </div>
           <div className="return-policy-card__body">
             <p>
-              All EvoStackr proprietary source code, templates, UI systems, documentation, and branding remain the intellectual property of EvoStackr unless explicitly transferred or licensed under a written client agreement or product license tier.
+              EvoStackr keeps ownership of its own source code, templates, UI systems, and branding unless we transfer rights in writing.
             </p>
             <p>
-              For custom client engagements, commercial ownership and repository rights are granted strictly within the agreed license boundaries upon full settlement of project invoices.
+              When you hire us for a custom build, you receive commercial ownership and repository access within the agreed license scope once invoices are settled.
             </p>
             <p>
-              You agree not to misuse EvoStackr services, attempt unauthorized access to servers, portals, or accounts, scrape or disrupt infrastructure, or redistribute licensed digital products outside permitted license terms.
+              Please use our sites and portals fairly: do not attempt unauthorized access, scrape or disrupt our servers, or redistribute licensed digital products outside your license terms.
             </p>
           </div>
         </article>
@@ -126,16 +126,16 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
           </div>
           <div className="return-policy-card__body">
             <p>
-              EvoStackr websites, portals, and services are provided on an <strong>&ldquo;as-is&rdquo;</strong> and <strong>&ldquo;as-available&rdquo;</strong> basis without warranties of any kind, whether express or implied, including fitness for a particular purpose or uninterrupted availability.
+              Our websites, portals, and services are provided <strong>&ldquo;as-is&rdquo;</strong> and <strong>&ldquo;as-available&rdquo;</strong> without guarantees of uninterrupted uptime or fitness for a specific purpose.
             </p>
             <p>
-              To the maximum extent permitted by applicable law, EvoStackr shall not be liable for any indirect, incidental, special, or consequential damages, or for loss of profits, data, or business opportunities arising from your use of our website, portals, or services.
+              As far as applicable law allows, EvoStackr is not liable for indirect or consequential damages, or for lost profits, data, or business opportunities tied to using our site, portals, or services.
             </p>
             <p>
-              These Terms of Service are governed by and construed in accordance with the <strong>laws of India</strong>.
+              These terms are governed by the <strong>laws of India</strong>.
             </p>
             <p>
-              For questions regarding these terms, contact us at{' '}
+              Questions? Email us at{' '}
               <a href="mailto:support@evostackr.in" className="link-underline">
                 support@evostackr.in
               </a>
@@ -150,7 +150,7 @@ export function TermsOfService({ onNavigateHome, onNavigate }: TermsOfServicePro
         <div className="return-policy-page__cta-box">
           <h2>Questions About These Terms?</h2>
           <p>
-            Reach out to our team directly for clarifications on project scope, licensing, or portal terms.
+            Write to our team directly if anything about project scope, licensing, or portal terms is unclear.
           </p>
           <div className="return-policy-page__actions">
             <a href="mailto:support@evostackr.in" className="btn btn--dark">

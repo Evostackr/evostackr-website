@@ -33,13 +33,13 @@ export function PrivacyPolicy({ onNavigateHome, onNavigate }: PrivacyPolicyProps
         <div className="return-policy-page__layout">
           <div className="section-label">
             <span className="section-label__line" />
-            <span className="text-meta">DATA PROTECTION &amp; PRIVACY NOTICE</span>
+            <span className="text-meta">PLAIN-ENGLISH PRIVACY NOTICE</span>
           </div>
           <h1 id="privacy-title" className="return-policy-page__title">
             Privacy <span className="text-editorial">Policy</span>
           </h1>
           <p className="return-policy-page__description">
-            This Privacy Policy explains how EvoStackr (<code>https://evostackr.in</code>) collects, uses, and protects information when you browse our website, submit service inquiries, or use our affiliated product portals.
+            Here is what data EvoStackr (<code>https://evostackr.in</code>) collects when you contact us or use our portals, how we use it, and how you can ask us to delete it.
           </p>
           <div className="return-policy-page__meta-badge">
             <span>Last Updated: December 2026</span>
@@ -58,16 +58,16 @@ export function PrivacyPolicy({ onNavigateHome, onNavigate }: PrivacyPolicyProps
             <h2 className="return-policy-card__title">Data Collected</h2>
           </div>
           <div className="return-policy-card__body">
-            <p>We collect only the information needed to operate our services and communicate with you:</p>
+            <p>We keep data collection minimal and tied to running our services:</p>
             <ul>
               <li>
-                <strong>Service Inquiries:</strong> Name, email address, and project or app details submitted when requesting custom development, SaaS builds, or Google Play closed testing coordination.
+                <strong>Service Inquiries:</strong> Your name, email address, and project or app details when you reach out for custom development, SaaS work, or Google Play closed testing.
               </li>
               <li>
-                <strong>Portal Authentication:</strong> Email address used for signing in and managing access on affiliated EvoStackr portals.
+                <strong>Portal Authentication:</strong> Your email address when you sign in to affiliated EvoStackr portals.
               </li>
               <li>
-                <strong>Analytics &amp; Server Logs:</strong> Standard technical telemetry such as IP address, browser type, and device information collected for performance, diagnostics, and security.
+                <strong>Analytics &amp; Server Logs:</strong> Basic technical logs—IP address, browser type, and device info—used for uptime, diagnostics, and security.
               </li>
             </ul>
           </div>
@@ -81,10 +81,10 @@ export function PrivacyPolicy({ onNavigateHome, onNavigate }: PrivacyPolicyProps
           </div>
           <div className="return-policy-card__body">
             <p>
-              <strong>EvoStackr does not collect or store credit/debit card numbers or bank account details.</strong>
+              <strong>EvoStackr never collects or stores your credit card, debit card, or bank account details.</strong>
             </p>
             <p>
-              All payments on affiliated portals (such as <code>rawlens.evostackr.in</code> and <code>evostackr.store</code>) are handled directly by third-party Merchant of Record processors. EvoStackr only receives order status and billing confirmation metadata required to fulfill access and support.
+              Payments on affiliated portals (<code>rawlens.evostackr.in</code> and <code>evostackr.store</code>) go directly through third-party Merchant of Record processors. We only receive order status and billing confirmation metadata so we can unlock your access and support your account.
             </p>
           </div>
         </article>
@@ -97,10 +97,10 @@ export function PrivacyPolicy({ onNavigateHome, onNavigate }: PrivacyPolicyProps
           </div>
           <div className="return-policy-card__body">
             <p>
-              Information is used solely to deliver requested services, manage portal access, send transactional or support emails, and maintain platform security.
+              We use your information only to deliver requested work, manage portal access, send transactional or support emails, and keep our systems secure.
             </p>
             <p>
-              <strong>We do not sell your personal data.</strong> Data is shared only with essential cloud hosting, email delivery, and payment infrastructure providers required to operate the service, or when legally required by applicable law.
+              <strong>We do not sell personal data.</strong> Information is shared only with the cloud hosting, email delivery, and payment infrastructure providers needed to run the service, or when required by law.
             </p>
           </div>
         </article>
@@ -113,10 +113,10 @@ export function PrivacyPolicy({ onNavigateHome, onNavigate }: PrivacyPolicyProps
           </div>
           <div className="return-policy-card__body">
             <p>
-              You may request access to, correction of, or deletion of your personal data at any time.
+              You can ask to see, correct, or delete your personal data at any time.
             </p>
             <p>
-              To submit a privacy request or ask questions about how your data is handled, email us at{' '}
+              Send any privacy request or question to{' '}
               <a href="mailto:support@evostackr.in" className="link-underline">
                 support@evostackr.in
               </a>
@@ -131,7 +131,7 @@ export function PrivacyPolicy({ onNavigateHome, onNavigate }: PrivacyPolicyProps
         <div className="return-policy-page__cta-box">
           <h2>Privacy &amp; Data Requests</h2>
           <p>
-            Contact our support team anytime to review, update, or remove your submitted information.
+            Email our team anytime to review, update, or remove your information.
           </p>
           <div className="return-policy-page__actions">
             <a href="mailto:support@evostackr.in" className="btn btn--dark">
