@@ -5,6 +5,9 @@
 /store/* https://evostackr.store/ 301
 /source https://evostackr.store/ 301
 /source/* https://evostackr.store/ 301
+/category https://evostackr.store/ 301
+/category/* https://evostackr.store/ 301
+/disclaimer https://evostackr.in/terms 301
 /about https://evostackr.in/ 301
 /about/* https://evostackr.in/ 301
 /blog https://blog.evostackr.in/ 301
