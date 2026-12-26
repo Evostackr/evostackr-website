@@ -79,9 +79,15 @@ function buildSitemapXml() {
     },
     {
       loc: `${BASE_URL}/services/google-play-closed-testing`,
-      lastmod: '2026-12-14',
+      lastmod: '2026-12-26',
       changefreq: 'weekly',
       priority: '0.9',
+    },
+    {
+      loc: `${BASE_URL}/services/google-play-closed-testing/offer-policy`,
+      lastmod: '2026-12-26',
+      changefreq: 'monthly',
+      priority: '0.7',
     },
     {
       loc: `${BASE_URL}/return-policy`,
