@@ -44,7 +44,7 @@ export const services: Service[] = [
       'Get support with Google Play closed testing for your Android app, with a clear service scope and straightforward pricing.',
     description:
       'Get support with Google Play closed testing for your Android app, with a clear service scope and straightforward pricing.',
-    startingPrice: '₹1,245 INR',
+    startingPrice: '₹1,335 INR',
     currency: 'INR',
     detailUrl: '/services/google-play-closed-testing',
     features: [

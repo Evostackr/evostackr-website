@@ -12,6 +12,8 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
     const isProducts = currentPath === '/products';
     const isServices = currentPath === '/services';
     const isClosedTesting = currentPath === '/services/google-play-closed-testing';
+    const isOfferPolicy =
+      currentPath === '/services/google-play-closed-testing/offer-policy';
     const isReturnPolicy =
       currentPath === '/return-policy' || currentPath === '/refund-policy';
     const isTerms = currentPath === '/terms';
@@ -140,7 +142,7 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
           url: `${baseUrl}/services/google-play-closed-testing`,
           offers: {
             '@type': 'Offer',
-            price: '1245',
+            price: '1335',
             priceCurrency: 'INR',
             availability: 'https://schema.org/InStock',
             url: `${baseUrl}/services/google-play-closed-testing`,
@@ -159,6 +161,76 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
             ],
           },
         };
+    } else if (isOfferPolicy) {
+      title = 'Closed Testing Offer Policy — 15% First App & 20% Bulk Discount | Evostackr';
+      description =
+        'Permanent discount policy for Evostackr Google Play closed testing: 15% off your first app (₹1,134.75 INR) or 20% off every app on 5+ bulk orders (₹1,068 INR/app) from the ₹1,335 INR base fee.';
+      canonical = `${baseUrl}/services/google-play-closed-testing/offer-policy`;
+      ogType = 'website';
+      schemaJson = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebPage',
+            '@id': `${baseUrl}/services/google-play-closed-testing/offer-policy#webpage`,
+            url: `${baseUrl}/services/google-play-closed-testing/offer-policy`,
+            name: 'Evostackr Closed Testing Offer Policy',
+            description,
+            publisher: {
+              '@type': 'Organization',
+              name: 'Evostackr',
+              url: `${baseUrl}/`,
+            },
+            breadcrumb: {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Closed Testing',
+                  item: `${baseUrl}/services/google-play-closed-testing`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: 'Offer Policy',
+                  item: `${baseUrl}/services/google-play-closed-testing/offer-policy`,
+                },
+              ],
+            },
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: 'Does the 15% or 20% closed testing discount expire?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. Both discounts are permanent pricing tiers offered by Evostackr for Google Play closed testing services.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'If I submit 5 apps on my very first order, do I get 35% off?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. Discounts do not stack. A first order with 5 or more apps qualifies for the 20% bulk discount on every app (₹1,068 INR per app instead of ₹1,335 INR).',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Can I add apps one by one over several weeks to unlock the 20% bulk discount?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'The 20% bulk rate applies when 5 or more apps are submitted together under one order and invoice.',
+                },
+              },
+            ],
+          },
+        ],
+      };
     } else if (isReturnPolicy) {
       title = 'Merchant Return & Refund Policy | Evostackr';
       description =

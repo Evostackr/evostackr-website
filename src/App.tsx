@@ -16,6 +16,7 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { WhatsAppContactWidget } from './components/WhatsAppContactWidget';
 import { GooglePlayClosedTesting } from './pages/GooglePlayClosedTesting';
+import { ClosedTestingOfferPolicy } from './pages/ClosedTestingOfferPolicy';
 import { OptimizationSuite } from './pages/OptimizationSuite';
 import { ServicesPage } from './pages/ServicesPage';
 import { ReturnPolicy } from './pages/ReturnPolicy';
@@ -72,6 +73,8 @@ function App() {
     currentPath === '/optimization';
 
   const isClosedTestingPage = currentPath === '/services/google-play-closed-testing';
+  const isOfferPolicyPage =
+    currentPath === '/services/google-play-closed-testing/offer-policy';
   const isReturnPolicyPage =
     currentPath === '/return-policy' || currentPath === '/refund-policy';
   const isTermsPage = currentPath === '/terms';
@@ -91,6 +94,11 @@ function App() {
             onNavigateHome={() => navigate('/')}
             onNavigate={navigate}
             onRequestQuote={() => window.dispatchEvent(new CustomEvent('open-contact-widget'))}
+          />
+        ) : isOfferPolicyPage ? (
+          <ClosedTestingOfferPolicy
+            onNavigateHome={() => navigate('/')}
+            onNavigate={navigate}
           />
         ) : isServicesPage ? (
           <ServicesPage

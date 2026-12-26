@@ -42,6 +42,16 @@ const routes = [
     robots: INDEX_ROBOTS,
   },
   {
+    route: '/services/google-play-closed-testing/offer-policy',
+    title: 'Closed Testing Offer Policy — 15% First App & 20% Bulk Discount | Evostackr',
+    description:
+      'Permanent discount policy for Evostackr Google Play closed testing: 15% off your first app (₹1,134.75 INR) or 20% off every app on 5+ bulk orders (₹1,068 INR/app) from the ₹1,335 INR base fee.',
+    canonical: `${BASE_URL}/services/google-play-closed-testing/offer-policy`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
     route: '/return-policy',
     title: 'Merchant Return & Refund Policy | Evostackr',
     description:

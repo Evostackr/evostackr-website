@@ -23,7 +23,7 @@ const featureOptions = [
   { id: 'admin', label: 'Custom Admin Dashboard', cost: 7000 },
   { id: 'payment', label: 'Payment Gateway Integration', cost: 6000 },
   { id: 'sms', label: 'Background Automation / SMS Engine', cost: 9000 },
-  { id: 'testing', label: 'Google Play 12-Tester Track', cost: 1245 },
+  { id: 'testing', label: 'Google Play 12-Tester Track', cost: 1335 },
   { id: 'seo', label: 'Technical SEO & Sub-Second Optimization', cost: 4000 },
 ];
 
@@ -46,7 +46,7 @@ export function InstantQuote() {
   );
 
   // Calculate ballpark cost
-  const baseCost = selectedIndustry === 'Google Play Closed Testing' ? 1245 : 12000;
+  const baseCost = selectedIndustry === 'Google Play Closed Testing' ? 1335 : 12000;
   const featuresCost = selectedFeatures.reduce((acc, featId) => {
     const feat = featureOptions.find((f) => f.id === featId);
     return acc + (feat ? feat.cost : 0);

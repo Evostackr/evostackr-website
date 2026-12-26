@@ -20,7 +20,7 @@ export const topicClusters: TopicCluster[] = [
       },
       {
         id: 'sub-closed-testing-pricing',
-        title: 'Closed Testing Cost, Currency Transparency & Starting Rates (₹1,245 INR / USD)',
+        title: 'Closed Testing Cost, Currency Transparency & Starting Rates (₹1,335 INR / USD)',
         intent: 'commercial',
         coverageStatus: 'covered',
         targetWordCount: 500,
@@ -212,7 +212,7 @@ export const searchIntentMappings: SearchIntentMapping[] = [
       'Google Play 12 testers 14 days service',
       'Android closed testing provider',
       'Google Play store publishing requirement service',
-      'closed testing starting ₹1245 INR',
+      'closed testing starting ₹1335 INR',
       'verified Android closed testing portfolio',
       'Google Play console production access assistance',
     ],

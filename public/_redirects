@@ -20,6 +20,7 @@
 / /index.html 200
 /services /services/index.html 200
 /services/google-play-closed-testing /services/google-play-closed-testing/index.html 200
+/services/google-play-closed-testing/offer-policy /services/google-play-closed-testing/offer-policy/index.html 200
 /return-policy /return-policy/index.html 200
 /refund-policy /return-policy 301
 /terms /terms/index.html 200

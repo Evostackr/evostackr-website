@@ -37,7 +37,7 @@ const serviceItems: ServiceItem[] = [
     title: 'Google Play Closed Testing & Publishing',
     description:
       '12 verified opt-in human testers running your Android build for 14+ continuous days to satisfy Google Play Console requirements, including daily engagement logs and WhatsApp coordination.',
-    tags: ['12 Active Testers', '14 Continuous Days', 'Console Compliance', '₹1,245 INR'],
+    tags: ['12 Active Testers', '14 Continuous Days', 'Console Compliance', '₹1,335 INR'],
     linkUrl: '/services/google-play-closed-testing',
     iconType: 'testing',
   },

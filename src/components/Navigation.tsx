@@ -41,24 +41,43 @@ export function Navigation({ currentPath, onNavigate }: NavigationProps) {
     onNavigate(targetPath, hash);
   };
 
+  const isClosedTestingPage =
+    currentPath === '/services/google-play-closed-testing';
+
   return (
     <>
       {/* Top Announcement Bar */}
       <div className="nav-topbar">
         <div className="nav-topbar__inner container">
-          <span className="nav-topbar__text">
-            10% off on any custom software &amp; website order.{' '}
-            <a
-              href="#instant-quote"
-              onClick={(e) => {
-                e.preventDefault();
-                handleLinkClick('/', '#instant-quote');
-              }}
-              className="nav-topbar__link"
-            >
-              Get Instant Quote &rarr;
-            </a>
-          </span>
+          {isClosedTestingPage ? (
+            <span className="nav-topbar__text">
+              Permanent Offer: 15% off your 1st app • 20% off each app on 5+ bulk orders.{' '}
+              <a
+                href="/services/google-play-closed-testing/offer-policy"
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleLinkClick('/services/google-play-closed-testing/offer-policy');
+                }}
+                className="nav-topbar__link"
+              >
+                Offer Policy &rarr;
+              </a>
+            </span>
+          ) : (
+            <span className="nav-topbar__text">
+              10% off on any custom software &amp; website order.{' '}
+              <a
+                href="#instant-quote"
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleLinkClick('/', '#instant-quote');
+                }}
+                className="nav-topbar__link"
+              >
+                Get Instant Quote &rarr;
+              </a>
+            </span>
+          )}
         </div>
       </div>
 

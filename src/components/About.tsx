@@ -370,7 +370,7 @@ export function About() {
                     <strong>Transparent Fixed Pricing</strong>
                   </div>
                   <p className="about__proof-tile-text">
-                    Clear, upfront starting rates (from â‚¹1,245 INR / $49 USD) with confirmed terms prior to engagement.
+                    Clear, upfront starting rates (from â‚¹1,335 INR / $49 USD) with confirmed terms prior to engagement.
                   </p>
                 </div>
               </div>

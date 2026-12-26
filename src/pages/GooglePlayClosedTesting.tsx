@@ -445,9 +445,23 @@ export function GooglePlayClosedTesting({ onNavigateHome, onNavigate, onRequestQ
 
             <div className="pricing-info__details">
               <div className="pricing-detail-item">
-                <h3 className="pricing-detail-title">Starting Price: ₹1,245 INR</h3>
+                <h3 className="pricing-detail-title">Starting Price: ₹1,335 INR</h3>
                 <p className="pricing-detail-desc">
-                  The verified starting reference fee is ₹1,245 INR. The displayed USD conversion is purely informational and derived from real-time foreign exchange market rates.
+                  The verified starting reference fee is ₹1,335 INR. The displayed USD conversion is purely informational and derived from real-time foreign exchange market rates. First-app orders receive 15% off (₹1,134.75 INR), and bulk orders of 5+ apps receive 20% off per app (₹1,068 INR/app).{' '}
+                  <a
+                    href="/services/google-play-closed-testing/offer-policy"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      if (onNavigate) {
+                        onNavigate('/services/google-play-closed-testing/offer-policy');
+                      } else {
+                        window.location.href = '/services/google-play-closed-testing/offer-policy';
+                      }
+                    }}
+                    className="link-underline"
+                  >
+                    View Offer Policy
+                  </a>
                 </p>
               </div>
 

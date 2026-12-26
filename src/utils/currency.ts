@@ -18,7 +18,7 @@ export interface CurrencyConversionState {
 const CACHE_KEY = 'evostackr_inr_usd_exchange_rate';
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours
 
-export const BASE_INR_PRICE = 1245;
+export const BASE_INR_PRICE = 1335;
 
 /**
  * Reads valid cached exchange rate from localStorage

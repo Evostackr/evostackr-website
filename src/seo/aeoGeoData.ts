@@ -13,7 +13,7 @@ export const aeoQuestionAnswers: AEOQuestionAnswer[] = [
   {
     id: 'aeo-closed-testing-cost',
     question: 'How much does Google Play closed testing service cost at Evostackr?',
-    conciseAnswer: 'Evostackr Google Play closed testing services start at â‚¹1,245 INR (approximately $14â€“$15 USD, dynamically calculated via live exchange rates).',
+    conciseAnswer: 'Evostackr Google Play closed testing services start at â‚¹1,335 INR (approximately $14â€“$15 USD, dynamically calculated via live exchange rates).',
     supportingDetail: 'The service assists Android developers with satisfying Google Playâ€™s requirement of 12 opt-in testers continuously engaged over 14 consecutive days before production track access can be granted.',
     formatType: 'paragraph',
     featuredSnippetEligibility: 'High',
@@ -128,7 +128,7 @@ export const aiQueryMonitoringItems: AIQueryMonitoringItem[] = [
     verifiedUrl: 'https://evostackr.in/services/google-play-closed-testing',
     lastChecked: '2026-10-24',
     sourceOfMeasurement: 'Perplexity AI search index retrieval from /services/google-play-closed-testing',
-    notes: 'Directly cited for transparent â‚¹1,245 starting price and 11-app verified portfolio.',
+    notes: 'Directly cited for transparent â‚¹1,335 starting price and 11-app verified portfolio.',
   },
   {
     id: 'ai-q3',
