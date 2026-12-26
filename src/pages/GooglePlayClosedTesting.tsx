@@ -63,6 +63,16 @@ function PortfolioCard({ app }: { app: ClosedTestingApp }) {
           <span className="portfolio-card__pkg-label text-meta">Package ID:</span>
           <code className="portfolio-card__pkg-code">{app.packageId}</code>
         </div>
+        {app.completedDate && (
+          <div className="portfolio-card__date">
+            <span className="portfolio-card__date-label text-meta">
+              {app.dateLabel || 'Date'}:
+            </span>
+            <span className="portfolio-card__date-value text-meta">
+              {app.completedDate}
+            </span>
+          </div>
+        )}
       </div>
 
       <div className="portfolio-card__actions">

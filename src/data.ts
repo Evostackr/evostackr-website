@@ -52,9 +52,23 @@ export interface ClosedTestingApp {
   iconPath: string;
   description?: string;
   featured?: boolean;
+  completedDate?: string;
+  dateLabel?: string;
 }
 
 export const closedTestingApps: ClosedTestingApp[] = [
+  {
+    id: 'trainstatus-live',
+    name: 'TrainStatus Live',
+    packageId: 'com.trainstatuslive.trainstatus_mobile',
+    playUrl: 'https://play.google.com/store/apps/details?id=com.trainstatuslive.trainstatus_mobile',
+    category: 'Travel & Transit',
+    iconPath: '/portfolio-icons/com_trainstatuslive_trainstatus_mobile.webp',
+    description: 'Live Indian Railways train running status, delay history, arrival alerts, timetables, and local metro/bus routes.',
+    featured: true,
+    completedDate: 'Dec 23, 2026',
+    dateLabel: 'Live After Testing',
+  },
   {
     id: 'vidoai-generator',
     name: 'VidoAI - AI Video Generator',
@@ -64,6 +78,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     iconPath: '/portfolio-icons/com_vidoai_generator.webp',
     description: 'AI video generation app on Android. Granted Google Play production access on Dec 2, 2026 after closed testing.',
     featured: true,
+    completedDate: 'Dec 2, 2026',
+    dateLabel: 'Production Access',
   },
   {
     id: 'jalwa-live',
@@ -74,6 +90,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     iconPath: '/portfolio-icons/com_jalwalive_app.webp',
     description: 'Live interactive broadcasting and social entertainment streaming platform on Android.',
     featured: true,
+    completedDate: 'Dec 19, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'quezzy',
@@ -83,6 +101,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Quiz & Education',
     iconPath: '/portfolio-icons/com_quezzy_quiz_app.webp',
     description: 'Multi-category trivia challenge and interactive knowledge assessment application.',
+    completedDate: 'Dec 24, 2025',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'notely',
@@ -92,6 +112,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Productivity',
     iconPath: '/portfolio-icons/com_notely_notes_app.webp',
     description: 'Minimalist note-taking, checklists, and daily personal organizer utility.',
+    completedDate: 'Mar 13, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'online-ludo',
@@ -101,6 +123,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Games',
     iconPath: '/portfolio-icons/com_online_ludo_game.webp',
     description: 'Real-time multiplayer digital board game with room lobbies and live dice matches.',
+    completedDate: 'Sep 26, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'sarkari-result',
@@ -110,6 +134,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Information',
     iconPath: '/portfolio-icons/com_sarkariresult_sarkariresult_app.webp',
     description: 'Public job notifications, examination results, and government recruitment updates.',
+    completedDate: 'Oct 12, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'cricmatch',
@@ -119,6 +145,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Sports',
     iconPath: '/portfolio-icons/com_cricmatch_app.webp',
     description: 'Real-time cricket score updates, match schedules, and ball-by-ball commentary.',
+    completedDate: 'Dec 22, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'tutorconnect',
@@ -128,6 +156,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Education',
     iconPath: '/portfolio-icons/com_TutorConnect.webp',
     description: 'Tutor-student discovery platform connecting learners with specialized subject mentors.',
+    completedDate: 'Sep 16, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'pdf-me',
@@ -137,6 +167,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Productivity',
     iconPath: '/portfolio-icons/com_pdfme_pdfeditor.webp',
     description: 'Mobile document scanner, PDF editor, conversion, and digital signature tool.',
+    completedDate: 'Sep 22, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'online-dating',
@@ -146,6 +178,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Dating',
     iconPath: '/portfolio-icons/com_online_datingapp.webp',
     description: 'Location-based social discovery, verified profiles, and private messaging.',
+    completedDate: 'Oct 23, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'myastro-ai',
@@ -155,6 +189,8 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Astrology',
     iconPath: '/portfolio-icons/com_myastro_ai.webp',
     description: 'AI-assisted astrological readings, birth chart calculations, and daily horoscopes.',
+    completedDate: 'Oct 31, 2026',
+    dateLabel: 'Play Store Updated',
   },
   {
     id: 'home-workout',
@@ -164,5 +200,7 @@ export const closedTestingApps: ClosedTestingApp[] = [
     category: 'Fitness',
     iconPath: '/portfolio-icons/com_homeworkout_fitness_app.webp',
     description: 'Daily exercise routines, no-equipment fitness challenges, and calorie trackers.',
+    completedDate: 'Oct 12, 2026',
+    dateLabel: 'Play Store Updated',
   },
 ];
