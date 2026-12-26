@@ -1,4 +1,5 @@
 import './ReturnPolicy.css';
+import { CONTACT_CONFIG, getWhatsAppMessageUrl } from '../config/contact';
 
 interface ClosedTestingOfferPolicyProps {
   onNavigateHome: () => void;
@@ -149,6 +150,20 @@ export function ClosedTestingOfferPolicy({
                   className="link-underline"
                 >
                   support@evostackr.in
+                </a>
+              </li>
+              <li>
+                <strong>WhatsApp:</strong>{' '}
+                <a
+                  href={getWhatsAppMessageUrl(
+                    false,
+                    'Hello Evostackr, I would like to claim the Google Play closed testing offer.'
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-underline"
+                >
+                  {CONTACT_CONFIG.whatsAppDisplay}
                 </a>
               </li>
               <li>
