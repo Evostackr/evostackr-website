@@ -3,8 +3,6 @@
 /products/ https://blog.evostackr.in/product-launches 301
 /store https://evostackr.store/ 301
 /store/* https://evostackr.store/ 301
-/source https://evostackr.store/ 301
-/source/* https://evostackr.store/ 301
 /category https://evostackr.store/ 301
 /category/* https://evostackr.store/ 301
 /categories https://evostackr.store/ 301
