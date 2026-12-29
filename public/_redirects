@@ -19,6 +19,11 @@
 /services /services/index.html 200
 /services/google-play-closed-testing /services/google-play-closed-testing/index.html 200
 /services/google-play-closed-testing/offer-policy /services/google-play-closed-testing/offer-policy/index.html 200
+/services/custom-website-development /services/custom-website-development/index.html 200
+/services/web-application-development /services/web-application-development/index.html 200
+/services/saas-platform-development /services/saas-platform-development/index.html 200
+/services/business-software-automation /services/business-software-automation/index.html 200
+/services/api-integrations-custom-engineering /services/api-integrations-custom-engineering/index.html 200
 /return-policy /return-policy/index.html 200
 /refund-policy /return-policy 301
 /terms /terms/index.html 200

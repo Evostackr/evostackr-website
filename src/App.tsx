@@ -19,6 +19,8 @@ import { GooglePlayClosedTesting } from './pages/GooglePlayClosedTesting';
 import { ClosedTestingOfferPolicy } from './pages/ClosedTestingOfferPolicy';
 import { OptimizationSuite } from './pages/OptimizationSuite';
 import { ServicesPage } from './pages/ServicesPage';
+import { ServiceDetailPage } from './pages/ServiceDetailPage';
+import { servicePages } from './data/servicePages';
 import { ReturnPolicy } from './pages/ReturnPolicy';
 import { TermsOfService } from './pages/TermsOfService';
 import { PrivacyPolicy } from './pages/PrivacyPolicy';
@@ -80,6 +82,10 @@ function App() {
   const isTermsPage = currentPath === '/terms';
   const isPrivacyPage = currentPath === '/privacy';
   const isServicesPage = currentPath === '/services';
+  const serviceDetailSlug = currentPath.startsWith('/services/')
+    ? currentPath.slice('/services/'.length)
+    : '';
+  const activeServicePage = serviceDetailSlug ? servicePages[serviceDetailSlug] : undefined;
 
   return (
     <div className="app-container app-loaded">
@@ -99,6 +105,13 @@ function App() {
           <ClosedTestingOfferPolicy
             onNavigateHome={() => navigate('/')}
             onNavigate={navigate}
+          />
+        ) : activeServicePage ? (
+          <ServiceDetailPage
+            data={activeServicePage}
+            onNavigateHome={() => navigate('/')}
+            onNavigate={navigate}
+            onRequestQuote={() => window.dispatchEvent(new CustomEvent('open-contact-widget'))}
           />
         ) : isServicesPage ? (
           <ServicesPage

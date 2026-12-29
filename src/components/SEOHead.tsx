@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { products } from '../data/products';
 import { services } from '../data/services';
+import { servicePages } from '../data/servicePages';
 
 interface SEOHeadProps {
   currentPath: string;
@@ -14,6 +15,10 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
     const isClosedTesting = currentPath === '/services/google-play-closed-testing';
     const isOfferPolicy =
       currentPath === '/services/google-play-closed-testing/offer-policy';
+    const serviceDetailSlug = currentPath.startsWith('/services/')
+      ? currentPath.slice('/services/'.length)
+      : '';
+    const activeServicePage = serviceDetailSlug ? servicePages[serviceDetailSlug] : undefined;
     const isReturnPolicy =
       currentPath === '/return-policy' || currentPath === '/refund-policy';
     const isTerms = currentPath === '/terms';
@@ -228,6 +233,53 @@ export function SEOHead({ currentPath }: SEOHeadProps) {
                 },
               },
             ],
+          },
+        ],
+      };
+    } else if (activeServicePage) {
+      title = activeServicePage.metaTitle;
+      description = activeServicePage.metaDescription;
+      canonical = `${baseUrl}/services/${activeServicePage.slug}`;
+      ogType = 'website';
+      schemaJson = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Service',
+            '@id': `${baseUrl}/services/${activeServicePage.slug}#service`,
+            name: activeServicePage.title,
+            serviceType: activeServicePage.serviceType,
+            description: activeServicePage.metaDescription,
+            provider: {
+              '@type': 'Organization',
+              name: 'Evostackr',
+              url: `${baseUrl}/`,
+            },
+            url: `${baseUrl}/services/${activeServicePage.slug}`,
+            breadcrumb: {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                { '@type': 'ListItem', position: 2, name: 'Services', item: `${baseUrl}/services` },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: activeServicePage.title,
+                  item: `${baseUrl}/services/${activeServicePage.slug}`,
+                },
+              ],
+            },
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: activeServicePage.faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+              },
+            })),
           },
         ],
       };

@@ -52,6 +52,56 @@ const routes = [
     robots: INDEX_ROBOTS,
   },
   {
+    route: '/services/custom-website-development',
+    title: 'Custom Website Development Services | Evostackr',
+    description:
+      'Custom websites built in React, TypeScript, and Next.js for sub-second loads, Core Web Vitals, technical SEO, and full source code ownership.',
+    canonical: `${BASE_URL}/services/custom-website-development`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
+    route: '/services/web-application-development',
+    title: 'Web Application Development Services | Evostackr',
+    description:
+      'Full-stack web application development in React 19, TypeScript, Node.js, and PostgreSQL with real-time state, auth, and full source code ownership.',
+    canonical: `${BASE_URL}/services/web-application-development`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
+    route: '/services/saas-platform-development',
+    title: 'SaaS Platform Development Services | Evostackr',
+    description:
+      'Multi-tenant SaaS engineering with tenant isolation, RBAC, subscription billing webhooks, admin dashboards, and full source code ownership.',
+    canonical: `${BASE_URL}/services/saas-platform-development`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
+    route: '/services/business-software-automation',
+    title: 'Business Software & Workflow Automation | Evostackr',
+    description:
+      'Custom business software, workflow automation, scheduled data pipelines, and Android utilities built to eliminate repetitive manual work.',
+    canonical: `${BASE_URL}/services/business-software-automation`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
+    route: '/services/api-integrations-custom-engineering',
+    title: 'API Integrations & Custom Engineering | Evostackr',
+    description:
+      'Custom REST and WebSocket API development, webhook verification, payment gateway integrations, and reliable data synchronization.',
+    canonical: `${BASE_URL}/services/api-integrations-custom-engineering`,
+    ogType: 'website',
+    ogImage: DEFAULT_IMAGE,
+    robots: INDEX_ROBOTS,
+  },
+  {
     route: '/return-policy',
     title: 'Merchant Return & Refund Policy | Evostackr',
     description:

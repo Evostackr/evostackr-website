@@ -18,7 +18,7 @@ const serviceItems: ServiceItem[] = [
     description:
       'Purpose-built websites and web apps written in React 19, TypeScript, and Next.js. Tuned for Core Web Vitals and fast first paint without heavy CMS or template runtimes.',
     tags: ['React 19', 'TypeScript', 'Next.js', 'Vite', 'Tailwind', 'Real-Time State'],
-    linkUrl: '/#contact',
+    linkUrl: '/services/web-application-development',
     iconType: 'code',
   },
   {
@@ -48,7 +48,7 @@ const serviceItems: ServiceItem[] = [
     description:
       'Component libraries, REST/webhook integrations, and cloud backends built for maintainability, strict access control, and predictable operating costs.',
     tags: ['Design Systems', 'Cloud Backend', 'API Integrations', 'Security Audits'],
-    linkUrl: '/#contact',
+    linkUrl: '/services/api-integrations-custom-engineering',
     iconType: 'design',
   },
 ];

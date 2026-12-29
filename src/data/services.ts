@@ -61,6 +61,7 @@ export const services: Service[] = [
     slug: 'custom-website-development',
     title: 'Custom Website Development',
     category: 'Web Engineering',
+    detailUrl: '/services/custom-website-development',
     shortDescription:
       'Purpose-built websites engineered for performance, accessibility, and business outcomes. No templates. No compromise.',
     description:
@@ -79,6 +80,7 @@ export const services: Service[] = [
     slug: 'web-application-development',
     title: 'Web Application Development',
     category: 'Application Engineering',
+    detailUrl: '/services/web-application-development',
     shortDescription:
       'Interactive web applications with complex state, real-time data, and robust architecture. From internal tools to customer-facing platforms.',
     description:
@@ -97,6 +99,7 @@ export const services: Service[] = [
     slug: 'saas-platform-development',
     title: 'SaaS Platform Development',
     category: 'Platform Engineering',
+    detailUrl: '/services/saas-platform-development',
     shortDescription:
       'Multi-tenant software platforms with subscription management, user provisioning, and scalable infrastructure from day one.',
     description:
@@ -115,6 +118,7 @@ export const services: Service[] = [
     slug: 'business-software-automation',
     title: 'Business Software & Automation',
     category: 'Automation Engineering',
+    detailUrl: '/services/business-software-automation',
     shortDescription:
       "Operational software that eliminates manual processes. Workflow automation, data pipelines, and systems that work while you don't.",
     description:
@@ -133,6 +137,7 @@ export const services: Service[] = [
     slug: 'api-integrations-custom-engineering',
     title: 'API Integrations & Custom Engineering',
     category: 'Systems Integration',
+    detailUrl: '/services/api-integrations-custom-engineering',
     shortDescription:
       'Third-party integrations, custom APIs, data synchronization, and the technical glue that connects your systems into a coherent whole.',
     description:

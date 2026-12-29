@@ -90,6 +90,36 @@ function buildSitemapXml() {
       priority: '0.7',
     },
     {
+      loc: `${BASE_URL}/services/custom-website-development`,
+      lastmod: '2026-12-29',
+      changefreq: 'monthly',
+      priority: '0.85',
+    },
+    {
+      loc: `${BASE_URL}/services/web-application-development`,
+      lastmod: '2026-12-29',
+      changefreq: 'monthly',
+      priority: '0.85',
+    },
+    {
+      loc: `${BASE_URL}/services/saas-platform-development`,
+      lastmod: '2026-12-29',
+      changefreq: 'monthly',
+      priority: '0.85',
+    },
+    {
+      loc: `${BASE_URL}/services/business-software-automation`,
+      lastmod: '2026-12-29',
+      changefreq: 'monthly',
+      priority: '0.85',
+    },
+    {
+      loc: `${BASE_URL}/services/api-integrations-custom-engineering`,
+      lastmod: '2026-12-29',
+      changefreq: 'monthly',
+      priority: '0.85',
+    },
+    {
       loc: `${BASE_URL}/return-policy`,
       lastmod: '2026-12-02',
       changefreq: 'monthly',
