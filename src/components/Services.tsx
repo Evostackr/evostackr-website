@@ -7,34 +7,14 @@ interface ServiceItem {
   description: string;
   tags: string[];
   linkUrl: string;
-  iconType: 'design' | 'code' | 'testing' | 'saas';
+  iconType: 'testing' | 'website' | 'code' | 'saas' | 'automation' | 'design';
 }
 
 const serviceItems: ServiceItem[] = [
   {
-    id: 'web-engineering',
-    number: '01',
-    title: 'Custom Web & Application Engineering',
-    description:
-      'Purpose-built websites and web apps written in React 19, TypeScript, and Next.js. Tuned for Core Web Vitals and fast first paint without heavy CMS or template runtimes.',
-    tags: ['React 19', 'TypeScript', 'Next.js', 'Vite', 'Tailwind', 'Real-Time State'],
-    linkUrl: '/services/web-application-development',
-    iconType: 'code',
-  },
-  {
-    id: 'independent-products',
-    number: '02',
-    title: 'Independent Software Products & Automation',
-    description:
-      'Proprietary tools built and operated by Evostackr: SMS Campaign Manager (Dual-SIM Android dispatch), 24IDChat (ephemeral messaging), and TempEmailFree (disposable mail with OTP detection).',
-    tags: ['Android Foreground Services', 'Dual-SIM', 'WebSockets', 'SQLite', 'APIs'],
-    linkUrl: 'https://blog.evostackr.in/product-launches',
-    iconType: 'saas',
-  },
-  {
     id: 'google-play-testing',
-    number: '03',
-    title: 'Google Play Closed Testing & Publishing',
+    number: '01',
+    title: 'Google Play Closed Testing',
     description:
       '12 verified opt-in human testers running your Android build for 14+ continuous days to satisfy Google Play Console requirements, including daily engagement logs and WhatsApp coordination.',
     tags: ['12 Active Testers', '14 Continuous Days', 'Console Compliance', '₹1,335 INR'],
@@ -42,12 +22,52 @@ const serviceItems: ServiceItem[] = [
     iconType: 'testing',
   },
   {
-    id: 'ux-architecture',
-    number: '04',
-    title: 'Interface Systems & Cloud Architecture',
+    id: 'custom-website-development',
+    number: '02',
+    title: 'Custom Website Development',
     description:
-      'Component libraries, REST/webhook integrations, and cloud backends built for maintainability, strict access control, and predictable operating costs.',
-    tags: ['Design Systems', 'Cloud Backend', 'API Integrations', 'Security Audits'],
+      'Purpose-built websites in React 19, TypeScript, and static-first setups engineered for fast first paint, Core Web Vitals, and technical SEO—with zero template bloat.',
+    tags: ['React 19', 'TypeScript', 'Core Web Vitals', 'Technical SEO'],
+    linkUrl: '/services/custom-website-development',
+    iconType: 'website',
+  },
+  {
+    id: 'web-application-development',
+    number: '03',
+    title: 'Web Application Development',
+    description:
+      'Interactive browser applications with real-time state, authentication, dashboards, and relational backends—built in TypeScript for daily team and customer use.',
+    tags: ['React 19', 'Node.js', 'PostgreSQL', 'Real-Time State'],
+    linkUrl: '/services/web-application-development',
+    iconType: 'code',
+  },
+  {
+    id: 'saas-platform-development',
+    number: '04',
+    title: 'SaaS Platform Development',
+    description:
+      'Multi-tenant subscription platforms with workspace isolation, role-based access control, webhook-verified billing, and admin consoles ready to scale.',
+    tags: ['Multi-Tenant', 'RBAC', 'Billing Webhooks', 'Admin Console'],
+    linkUrl: '/services/saas-platform-development',
+    iconType: 'saas',
+  },
+  {
+    id: 'business-software-automation',
+    number: '05',
+    title: 'Business Software & Automation',
+    description:
+      'Operational tools, scheduled workflows, data pipelines, and native Android utilities that replace repetitive manual work with deterministic, logged runs.',
+    tags: ['Workflow Automation', 'Data Pipelines', 'Android Kotlin', 'SQLite'],
+    linkUrl: '/services/business-software-automation',
+    iconType: 'automation',
+  },
+  {
+    id: 'api-integrations-custom-engineering',
+    number: '06',
+    title: 'API Integrations & Custom Engineering',
+    description:
+      'Custom REST and WebSocket APIs, HMAC-verified webhooks, payment connectors, and bidirectional data sync built with clear payload contracts.',
+    tags: ['REST APIs', 'WebSockets', 'HMAC Webhooks', 'Cloudflare Workers'],
     linkUrl: '/services/api-integrations-custom-engineering',
     iconType: 'design',
   },
@@ -109,6 +129,27 @@ export function Services({ onNavigate }: ServicesProps) {
 
               {/* Graphic Illustration Column */}
               <div className="services__row-visual" aria-hidden="true">
+                {item.iconType === 'website' && (
+                  <div className="services__visual-badge">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                      <rect x="2" y="4" width="20" height="16" rx="2" stroke="#121316" strokeWidth="1.75" fill="#FEE2E2" />
+                      <line x1="2" y1="9" x2="22" y2="9" stroke="#121316" strokeWidth="1.75" />
+                      <circle cx="5.5" cy="6.5" r="0.8" fill="#EF4444" />
+                      <circle cx="8.5" cy="6.5" r="0.8" fill="#121316" />
+                      <rect x="5" y="12" width="6" height="5" rx="1" stroke="#121316" strokeWidth="1.5" fill="#FFFFFF" />
+                      <line x1="13" y1="13" x2="19" y2="13" stroke="#EF4444" strokeWidth="1.75" strokeLinecap="round" />
+                      <line x1="13" y1="16" x2="17" y2="16" stroke="#121316" strokeWidth="1.5" strokeLinecap="round" />
+                    </svg>
+                  </div>
+                )}
+                {item.iconType === 'automation' && (
+                  <div className="services__visual-badge">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                      <circle cx="12" cy="12" r="4" stroke="#121316" strokeWidth="1.75" fill="#FEE2E2" />
+                      <path d="M12 2V5M12 19V22M2 12H5M19 12H22M4.93 4.93L7.05 7.05M16.95 16.95L19.07 19.07M4.93 19.07L7.05 16.95M16.95 7.05L19.07 4.93" stroke="#EF4444" strokeWidth="1.75" strokeLinecap="round" />
+                    </svg>
+                  </div>
+                )}
                 {item.iconType === 'code' && (
                   <div className="services__visual-badge">
                     <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
