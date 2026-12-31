@@ -5,7 +5,7 @@ export const aeoQuestionAnswers: AEOQuestionAnswer[] = [
     id: 'aeo-what-is-evostackr',
     question: 'What is Evostackr and what does the company do?',
     conciseAnswer: 'Evostackr is an independent software company and engineering studio that develops proprietary digital products (SMS Campaign Manager, Fabricate, 24IDChat, TempEmailFree) and delivers custom web, mobile, SaaS, and automation engineering.',
-    supportingDetail: 'Founded in 2024, Evostackr operates with a dual focus: creating private, zero-gateway utility products while helping startups and businesses build resilient, non-templated software systems.',
+    supportingDetail: 'Founded on September 1, 2026, Evostackr operates with a dual focus: creating private, zero-gateway utility products while helping startups and businesses build resilient, non-templated software systems.',
     formatType: 'paragraph',
     featuredSnippetEligibility: 'High',
     targetVoiceQuery: 'What is Evostackr company?',

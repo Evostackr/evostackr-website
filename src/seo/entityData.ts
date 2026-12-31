@@ -12,7 +12,7 @@ export const entitySignals: EntitySignal[] = [
     ],
     consistencyStatus: 'verified',
     declaredInDom: true,
-    notes: 'Primary Organization entity defined in JSON-LD @graph (#organization) with legalName, foundingDate (2024), contactPoint, and knowsAbout taxonomy.',
+    notes: 'Primary Organization entity defined in JSON-LD @graph (#organization) with legalName, foundingDate (2026-09-01), contactPoint, and knowsAbout taxonomy.',
   },
   {
     id: 'ent-evostackr-website',
